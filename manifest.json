@@ -1,6 +1,6 @@
 {
   "manifestVersion": 1,
-  "updatedAt": "2026-12-05T04:55:45.733Z",
+  "updatedAt": "2026-12-05T05:15:57.422Z",
   "links": {
     "website": "https://ninjasrise.com",
     "discord": "https://discord.com/invite/btfUdFeqmn",
@@ -8,8 +8,8 @@
   },
   "news": [
     {
-      "id": "release-1.0.6",
-      "title": "Ninja's Rise v1.0.6",
+      "id": "release-1.0.7",
+      "title": "Ninja's Rise v1.0.7",
       "date": "dic 2026",
       "tag": "Actualización",
       "summary": "Modpack sincronizado con 601 archivos listos para jugar en Forge 1.12.2."
@@ -21,7 +21,7 @@
       "name": "Ninja's Rise",
       "subtitle": "Modpack Oficial · Forge 1.12.2",
       "description": "Modpack oficial del servidor Ninja's Rise (Forge 1.12.2 + CatServer). Los mods se actualizan automáticamente al iniciar.",
-      "version": "1.0.6",
+      "version": "1.0.7",
       "minecraftVersion": "1.12.2",
       "loader": {
         "type": "forge",
@@ -1190,7 +1190,7 @@
         {
           "path": "config/fancymenu/assets/WIND_-_Naruto_Ending_OST_Anime_Song_Cover_Akeboshi_No_Copyright_Lyrics.wav",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/config/fancymenu/assets/WIND_-_Naruto_Ending_OST_Anime_Song_Cover_Akeboshi_No_Copyright_Lyrics.wav",
-          "sha256": "dc0ec4b2374c58c600ef3eb616a6cd9ba76d99a39a247950865784126d02aeae",
+          "sha256": "10ca6afc4e303e6532e81ae62f19bb07f7de3d25898a9930f1e50d45af7a4815",
           "size": 42203892,
           "required": true
         },
