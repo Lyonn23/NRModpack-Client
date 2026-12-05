@@ -1,6 +1,6 @@
 {
   "manifestVersion": 1,
-  "updatedAt": "2026-12-05T05:15:57.422Z",
+  "updatedAt": "2026-12-05T05:21:06.381Z",
   "links": {
     "website": "https://ninjasrise.com",
     "discord": "https://discord.com/invite/btfUdFeqmn",
@@ -8,8 +8,8 @@
   },
   "news": [
     {
-      "id": "release-1.0.7",
-      "title": "Ninja's Rise v1.0.7",
+      "id": "release-1.0.8",
+      "title": "Ninja's Rise v1.0.8",
       "date": "dic 2026",
       "tag": "Actualización",
       "summary": "Modpack sincronizado con 601 archivos listos para jugar en Forge 1.12.2."
@@ -21,7 +21,7 @@
       "name": "Ninja's Rise",
       "subtitle": "Modpack Oficial · Forge 1.12.2",
       "description": "Modpack oficial del servidor Ninja's Rise (Forge 1.12.2 + CatServer). Los mods se actualizan automáticamente al iniciar.",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "minecraftVersion": "1.12.2",
       "loader": {
         "type": "forge",
@@ -1498,8 +1498,8 @@
         {
           "path": "config/fancymenu/config.txt",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/config/fancymenu/config.txt",
-          "sha256": "76f8b9787978ba9fd2c555f3e95c0a37abd958a9a110a834c1b38f6dd0e4decc",
-          "size": 1723,
+          "sha256": "66533c591584461320dad3433ee483af2217d17f80c5932bdeb24bd0ff3b84aa",
+          "size": 1724,
           "required": true
         },
         {
