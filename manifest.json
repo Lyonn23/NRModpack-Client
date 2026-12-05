@@ -1,6 +1,6 @@
 {
   "manifestVersion": 1,
-  "updatedAt": "2026-12-05T04:54:51.211Z",
+  "updatedAt": "2026-12-05T04:55:45.733Z",
   "links": {
     "website": "https://ninjasrise.com",
     "discord": "https://discord.com/invite/btfUdFeqmn",
@@ -8,11 +8,11 @@
   },
   "news": [
     {
-      "id": "release-1.0.5",
-      "title": "Ninja's Rise v1.0.5",
+      "id": "release-1.0.6",
+      "title": "Ninja's Rise v1.0.6",
       "date": "dic 2026",
       "tag": "Actualización",
-      "summary": "Modpack sincronizado con 599 archivos listos para jugar en Forge 1.12.2."
+      "summary": "Modpack sincronizado con 601 archivos listos para jugar en Forge 1.12.2."
     }
   ],
   "profiles": [
@@ -21,7 +21,7 @@
       "name": "Ninja's Rise",
       "subtitle": "Modpack Oficial · Forge 1.12.2",
       "description": "Modpack oficial del servidor Ninja's Rise (Forge 1.12.2 + CatServer). Los mods se actualizan automáticamente al iniciar.",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "minecraftVersion": "1.12.2",
       "loader": {
         "type": "forge",
@@ -4230,6 +4230,22 @@
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/options.txt",
           "sha256": "9942106017ff389e8ad7d32c5deba13bce08198a94d823ce95d446b957da1ff8",
           "size": 5925,
+          "required": false,
+          "onlyIfMissing": true
+        },
+        {
+          "path": "optionsof.txt",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/optionsof.txt",
+          "sha256": "48ccf243cf367e505afbadce92f6ead621181244aad8b4628e743edc59ac03a7",
+          "size": 1361,
+          "required": false,
+          "onlyIfMissing": true
+        },
+        {
+          "path": "optionsshaders.txt",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/optionsshaders.txt",
+          "sha256": "4f76e41eb0440666e7f6037d6a9873dcb77d54852b5ca65e58fd391d2a885df9",
+          "size": 348,
           "required": false,
           "onlyIfMissing": true
         },
