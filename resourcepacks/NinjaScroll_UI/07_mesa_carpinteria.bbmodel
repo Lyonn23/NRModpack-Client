@@ -1,0 +1,148 @@
+{
+  "meta": {
+    "format_version": "4.5",
+    "creation_time": 1794726600,
+    "model_format": "free",
+    "box_uv": false
+  },
+  "name": "07_mesa_carpinteria",
+  "geometry_name": "07_mesa_carpinteria",
+  "resolution": {
+    "width": 256,
+    "height": 256
+  },
+  "elements": [
+    {
+      "name": "scroll_parchment",
+      "from": [
+        -88,
+        0,
+        -90
+      ],
+      "to": [
+        88,
+        0.5,
+        90
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            176,
+            180
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            176,
+            180
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "9ce636fc-8b4f-4a7f-88cb-4c6f9bfad778"
+    },
+    {
+      "name": "top_scroll_cylinder",
+      "from": [
+        -88,
+        0.5,
+        74
+      ],
+      "to": [
+        88,
+        4.5,
+        90
+      ],
+      "origin": [
+        0,
+        2.5,
+        82
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            176,
+            16
+          ],
+          "texture": 0
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            176,
+            6
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "c80e6e66-a81e-4fcc-a48a-d3eac860f0d9"
+    },
+    {
+      "name": "bottom_scroll_hem",
+      "from": [
+        -88,
+        0.2,
+        -90
+      ],
+      "to": [
+        88,
+        1.5,
+        -83
+      ],
+      "origin": [
+        0,
+        0.8,
+        -86.5
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            173,
+            176,
+            180
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "510eddc2-fefb-4be8-80d8-da883e9d2c04"
+    }
+  ],
+  "outliner": [
+    {
+      "name": "07_mesa_carpinteria",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "children": []
+    }
+  ],
+  "textures": [
+    {
+      "name": "07_mesa_carpinteria",
+      "folder": "container",
+      "namespace": "minecraft",
+      "id": "0",
+      "particle": false,
+      "render_mode": "default",
+      "saved": true,
+      "uuid": "00ca2e13-5e0a-455e-850e-4587d5c521d8",
+      "source": "data:image/png;base64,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"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "talentbound:crest_pakura"
+    },
+    "title": {
+      "text": "Linaje de Pakura (Shakuton)"
+    },
+    "description": {
+      "text": "Sunagakure | Momificación / Daño por Desecación"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "talentbound:bienvenido_shinobi",
+  "criteria": {
+    "obtenido": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "meta": {
+    "format_version": "4.5",
+    "creation_time": 1794726600,
+    "model_format": "free",
+    "box_uv": false
+  },
+  "name": "08_orochimaru_cultivate",
+  "geometry_name": "08_orochimaru_cultivate",
+  "resolution": {
+    "width": 256,
+    "height": 256
+  },
+  "elements": [
+    {
+      "name": "scroll_parchment",
+      "from": [
+        -88,
+        0,
+        -83
+      ],
+      "to": [
+        88,
+        0.5,
+        83
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            176,
+            166
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            176,
+            166
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "e5c40e30-c1a8-4c25-8077-bea82499eac0"
+    },
+    {
+      "name": "top_scroll_cylinder",
+      "from": [
+        -88,
+        0.5,
+        67
+      ],
+      "to": [
+        88,
+        4.5,
+        83
+      ],
+      "origin": [
+        0,
+        2.5,
+        75
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            176,
+            16
+          ],
+          "texture": 0
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            176,
+            6
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "86fcac5a-738b-4921-a12d-eeb792176482"
+    },
+    {
+      "name": "bottom_scroll_hem",
+      "from": [
+        -88,
+        0.2,
+        -83
+      ],
+      "to": [
+        88,
+        1.5,
+        -76
+      ],
+      "origin": [
+        0,
+        0.8,
+        -79.5
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            159,
+            176,
+            166
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "832950cc-09ea-48d5-a46d-239f5b197305"
+    }
+  ],
+  "outliner": [
+    {
+      "name": "08_orochimaru_cultivate",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "children": []
+    }
+  ],
+  "textures": [
+    {
+      "name": "08_orochimaru_cultivate",
+      "folder": "container",
+      "namespace": "minecraft",
+      "id": "0",
+      "particle": false,
+      "render_mode": "default",
+      "saved": true,
+      "uuid": "e3a5bb0a-5ef0-449e-bf14-57d1cbc97d42",
+      "source": "data:image/png;base64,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"
+    }
+  ]
+}

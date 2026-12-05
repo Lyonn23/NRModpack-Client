@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "talentbound:crest_jogan"
+    },
+    "title": {
+      "text": "Linaje Jōgan"
+    },
+    "description": {
+      "text": "Herencia Ocular Pura | Rastreo / Anti-Entidades Dimensionales"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "talentbound:bienvenido_shinobi",
+  "criteria": {
+    "obtenido": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

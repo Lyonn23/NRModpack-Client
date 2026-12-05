@@ -1,0 +1,299 @@
+{
+    "constants": {
+        "image_interval": 3.0,
+        "transition_duration": 0.6,
+        "tip_interval": 7.0,
+        "random_slide_order": true,
+        "tip_seed": "generate_seed()",
+        "slideshow_seed": "generate_seed()"
+    },
+    "functions": {
+        "slideshow_frame_inner(float timeSub)": "floor((time - timeSub) / image_interval)",
+        "slideshow_frame(float timeSub, int count)": "random_slide_order ? ( random_int( slideshow_seed, slideshow_frame_inner(timeSub), count ) ) : slideshow_frame_inner(timeSub)"
+    },
+    "variables": {
+    },
+    "renders": [
+        {
+            "image": {
+                "parent": "builtin/slideshow",
+                "image": "config:slideshow_#.png",
+                "frame": "slideshow_frame(transition_duration, frame_count)",
+                "position_type": "CENTER",
+                "offset_pos": "CENTER",
+                "colour": "0xFF_FF_FF_FF",
+                "position": {
+                    "x": "0",
+                    "y": "0",
+                    "width": "screen_width",
+                    "height": "screen_height"
+                },
+                "texture": {
+                    "x": "0",
+                    "y": "0",
+                    "width": "1",
+                    "height": "1"
+                }
+            }
+        },
+        {
+            "image": {
+                "parent": "builtin/slideshow",
+                "image": "config:slideshow_#.png",
+                "frame": "slideshow_frame(0, frame_count)",
+                "position_type": "CENTER",
+                "offset_pos": "CENTER",
+                "colour": "0xFF_FF_FF | (0xFF00_0000 & (0x0100_0000 * floor(0xFF * min(1, ((transition_duration <= 0.01) ? (0) : (time / transition_duration)) % image_interval))))",
+                "position": {
+                    "x": "0",
+                    "y": "0",
+                    "width": "screen_width",
+                    "height": "screen_height"
+                },
+                "texture": {
+                    "x": "0",
+                    "y": "0",
+                    "width": "1",
+                    "height": "1"
+                }
+            }
+        },
+        {
+            "image": {
+                "parent": "builtin/image",
+                "image": "config:nr_gradient.png",
+                "position_type": "BOTTOM_CENTER",
+                "offset_pos": "CENTER",
+                "colour": "0xFF_FF_FF_FF",
+                "position": {
+                    "x": "0",
+                    "y": "-42",
+                    "width": "screen_width",
+                    "height": "84"
+                },
+                "texture": {
+                    "x": "0",
+                    "y": "0",
+                    "width": "1",
+                    "height": "1"
+                }
+            }
+        },
+        {
+            "image": {
+                "parent": "builtin/image",
+                "image": "customloadingscreen:textures/generic/white.png",
+                "position_type": "BOTTOM_CENTER",
+                "offset_pos": "CENTER",
+                "colour": "0x9A_00_00_00",
+                "position": {
+                    "x": "0",
+                    "y": "-26",
+                    "width": "min(300, screen_width - 140)",
+                    "height": "7"
+                },
+                "texture": {
+                    "x": "0",
+                    "y": "0",
+                    "width": "1",
+                    "height": "1"
+                }
+            }
+        },
+        {
+            "image": {
+                "parent": "builtin/image",
+                "image": "customloadingscreen:textures/generic/white.png",
+                "position_type": "BOTTOM_CENTER",
+                "offset_pos": "CENTER",
+                "colour": "0xFF_FF_FF_FF",
+                "position": {
+                    "x": "(1 - (min(300, screen_width - 140) / 2)) + (((min(300, screen_width - 140) - 2) * percentage) / 2)",
+                    "y": "-26",
+                    "width": "(min(300, screen_width - 140) - 2) * percentage",
+                    "height": "5"
+                },
+                "texture": {
+                    "x": "0",
+                    "y": "0",
+                    "width": "1",
+                    "height": "1"
+                }
+            }
+        },
+        {
+            "image": {
+                "parent": "builtin/image",
+                "image": "customloadingscreen:textures/generic/white.png",
+                "position_type": "BOTTOM_CENTER",
+                "offset_pos": "CENTER",
+                "colour": "0x60_FF_FF_FF",
+                "position": {
+                    "x": "0",
+                    "y": "-30",
+                    "width": "min(300, screen_width - 140)",
+                    "height": "1"
+                },
+                "texture": {
+                    "x": "0",
+                    "y": "0",
+                    "width": "1",
+                    "height": "1"
+                }
+            }
+        },
+        {
+            "image": {
+                "parent": "builtin/image",
+                "image": "customloadingscreen:textures/generic/white.png",
+                "position_type": "BOTTOM_CENTER",
+                "offset_pos": "CENTER",
+                "colour": "0x60_FF_FF_FF",
+                "position": {
+                    "x": "0",
+                    "y": "-22",
+                    "width": "min(300, screen_width - 140)",
+                    "height": "1"
+                },
+                "texture": {
+                    "x": "0",
+                    "y": "0",
+                    "width": "1",
+                    "height": "1"
+                }
+            }
+        },
+        {
+            "image": {
+                "parent": "builtin/image",
+                "image": "customloadingscreen:textures/generic/white.png",
+                "position_type": "BOTTOM_CENTER",
+                "offset_pos": "CENTER",
+                "colour": "0xFF_FF_FF_FF",
+                "position": {
+                    "x": "0.5 - (min(300, screen_width - 140) / 2)",
+                    "y": "-26",
+                    "width": "1",
+                    "height": "7"
+                },
+                "texture": {
+                    "x": "0",
+                    "y": "0",
+                    "width": "1",
+                    "height": "1"
+                }
+            }
+        },
+        {
+            "image": {
+                "parent": "builtin/image",
+                "image": "customloadingscreen:textures/generic/white.png",
+                "position_type": "BOTTOM_CENTER",
+                "offset_pos": "CENTER",
+                "colour": "0xFF_FF_FF_FF",
+                "position": {
+                    "x": "0.5 + (min(300, screen_width - 140) / 2)",
+                    "y": "-26",
+                    "width": "1",
+                    "height": "7"
+                },
+                "texture": {
+                    "x": "0",
+                    "y": "0",
+                    "width": "1",
+                    "height": "1"
+                }
+            }
+        },
+        {
+            "image": {
+                "parent": "builtin/text",
+                "image": "textures/font/ascii.png",
+                "text": "(floor(percentage * 100)) + '%'",
+                "scale": "(screen_width >= 520) ? 2 : 1",
+                "position_type": "BOTTOM_CENTER",
+                "offset_pos": "TOP_RIGHT",
+                "position": {
+                    "x": "-(min(300, screen_width - 140) / 2) - 10",
+                    "y": "(screen_width >= 520) ? -35 : -30.5"
+                },
+                "colour": "0xFF_FF_FF_FF"
+            }
+        },
+        {
+            "image": {
+                "parent": "builtin/text",
+                "image": "textures/font/ascii.png",
+                "text": "(screen_width >= 340) ? (is_reloading ? status : (status + ' - ' + sub_status)) : status",
+                "position_type": "BOTTOM_CENTER",
+                "offset_pos": "TOP_CENTER",
+                "position": {
+                    "x": "0",
+                    "y": "-40"
+                },
+                "colour": "0xFF_FF_FF_FF"
+            }
+        },
+        {
+            "image": {
+                "parent": "builtin/text",
+                "image": "textures/font/ascii.png",
+                "text": "'NINJAS RISE'",
+                "scale": "(screen_width >= 520) ? 2 : 1",
+                "position_type": "BOTTOM_CENTER",
+                "offset_pos": "TOP_CENTER",
+                "position": {
+                    "x": "0",
+                    "y": "-62"
+                },
+                "colour": "0xFF_FF_FF_FF"
+            }
+        },
+        {
+            "image": {
+                "parent": "builtin/text",
+                "image": "textures/font/ascii.png",
+                "text": "(has_tips() & tip_interval > 0 & (screen_width >= 280)) ? tip(random_int(tip_seed, floor(time / tip_interval), tip_count())) : ''",
+                "position_type": "BOTTOM_LEFT",
+                "offset_pos": "TOP_LEFT",
+                "position": {
+                    "x": "10",
+                    "y": "-12"
+                },
+                "colour": "0xB4_FF_FF_FF"
+            }
+        },
+        {
+            "image": {
+                "parent": "builtin/text",
+                "image": "textures/font/ascii.png",
+                "text": "(forge_progress_bar_count > 0) ? ('MODS ' + forge_progress_bar_count) : ''",
+                "position_type": "TOP_LEFT",
+                "offset_pos": "TOP_LEFT",
+                "position": {
+                    "x": "10",
+                    "y": "10"
+                },
+                "colour": "0xF0_FF_FF_FF"
+            }
+        },
+        {
+            "image": {
+                "parent": "builtin/text",
+                "image": "textures/font/ascii.png",
+                "text": "'RAM ' + memory_used + ' / ' + memory_max + ' MB'",
+                "position_type": "TOP_RIGHT",
+                "offset_pos": "TOP_RIGHT",
+                "position": {
+                    "x": "-10",
+                    "y": "10"
+                },
+                "colour": "0xF0_FF_FF_FF"
+            }
+        }
+    ],
+    "factories": [
+    ],
+    "actions": [
+    ]
+}

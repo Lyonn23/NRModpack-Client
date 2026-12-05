@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "talentbound:crest_yotsuki"
+    },
+    "title": {
+      "text": "Clan Yotsuki"
+    },
+    "description": {
+      "text": "Kumogakure | Brawler / Armadura de Rayo / Ranton"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "talentbound:bienvenido_shinobi",
+  "criteria": {
+    "obtenido": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

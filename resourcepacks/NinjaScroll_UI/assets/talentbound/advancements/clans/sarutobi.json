@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "talentbound:crest_sarutobi"
+    },
+    "title": {
+      "text": "Clan Sarutobi"
+    },
+    "description": {
+      "text": "Konohagakure | Maestro de Bastón / Invocación Rey Mono Enma"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "talentbound:bienvenido_shinobi",
+  "criteria": {
+    "obtenido": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

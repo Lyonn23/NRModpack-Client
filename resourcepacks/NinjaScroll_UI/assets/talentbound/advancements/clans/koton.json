@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "talentbound:crest_koton"
+    },
+    "title": {
+      "text": "Linaje del Elemento Acero (Kōton)"
+    },
+    "description": {
+      "text": "Sunagakure / Iwagakure | Tanque Físico / Piel de Acero"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "talentbound:bienvenido_shinobi",
+  "criteria": {
+    "obtenido": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

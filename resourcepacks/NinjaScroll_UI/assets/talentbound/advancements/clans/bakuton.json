@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "talentbound:crest_bakuton"
+    },
+    "title": {
+      "text": "Clan del Cuerpo Explosivo (Bakuton)"
+    },
+    "description": {
+      "text": "Iwagakure | Daño en Área / Explosiones"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "talentbound:bienvenido_shinobi",
+  "criteria": {
+    "obtenido": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

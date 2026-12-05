@@ -1,0 +1,153 @@
+{
+  "custom_sharingan": {
+    "example_sharingan": {
+      "display_name": "Example Custom Sharingan",
+      "player_name": "YourUsername",
+      "player_uuid": "your-uuid-here",
+      "allow_others": false,
+      "description": "An example custom Sharingan lineage - edit or delete this!",
+      "tomoe_1_texture": "",
+      "tomoe_2_texture": "",
+      "tomoe_3_texture": "",
+      "ms_texture": "shinobiaddon:textures/dynamic/ms/mangekyo_itachi.png",
+      "ms_abilities": [
+        "amaterasu",
+        "tsukuyomi"
+      ],
+      "ems_texture": "shinobiaddon:textures/dynamic/ems/ems_itachi.png",
+      "ems_abilities": [
+        "amaterasu",
+        "tsukuyomi",
+        "hinokagutsuchi",
+        "susanoo"
+      ],
+      "rinnegan_texture": "shinobiaddon:textures/dynamic/rinnegan/rinnegan_activated.png",
+      "rinnegan_abilities": [
+        "shinra_tensei",
+        "bansho_tenin",
+        "preta_path"
+      ],
+      "rinne_tomoe_texture": "shinobiaddon:textures/dynamic/rinnegan/rinnetomoe_itachi.png",
+      "rinne_tomoe_abilities": [
+        "amenotejikara",
+        "shinra_tensei",
+        "bansho_tenin",
+        "preta_path"
+      ],
+      "rinne_sharingan_texture": "shinobiaddon:textures/dynamic/rinnegan/rinne_sharingan.png",
+      "can_evolve_to_rinnegan": true,
+      "can_evolve_to_ms": true,
+      "ms_random_fallback": false,
+      "can_evolve_to_ems": true,
+      "susanoo_color": "red"
+    }
+  },
+  "custom_byakugan": {
+    "example_byakugan": {
+      "display_name": "Example Custom Byakugan",
+      "player_name": "YourUsername",
+      "player_uuid": "your-uuid-here",
+      "allow_others": false,
+      "description": "An example custom Byakugan lineage - edit or delete this!",
+      "byakugan_texture": "",
+      "tenseigan_texture": "shinobiaddon:textures/dynamic/tenseigan/tenseigan_activated.png",
+      "tcm_texture": "shinobiaddon:textures/dynamic/tenseigan/tcm_activated.png",
+      "tcm_armor_texture": "shinobiaddon:textures/models/armor/tenseigan_chakramode.png",
+      "tcm_particle_color": "0x20E0FFFF",
+      "can_evolve_to_tenseigan": true,
+      "can_evolve_to_tcm": true
+    }
+  },
+  "custom_ketsuryugan": {
+    "example_ketsuryugan": {
+      "display_name": "Example Custom Ketsuryugan",
+      "player_name": "YourUsername",
+      "player_uuid": "your-uuid-here",
+      "allow_others": false,
+      "description": "An example custom Ketsuryugan lineage - edit or delete this!",
+      "ketsuryugan_texture": "",
+      "abilities": [
+        "exploding_human",
+        "blood_dragon"
+      ]
+    }
+  },
+  "custom_ability_names": {},
+  "_comment": "Custom Dojutsu Lineages - Define complete eye progressions here!",
+  "_sharingan_help": "Each sharingan entry defines the full progression: Tomoe -\u003e MS -\u003e EMS -\u003e Rinnegan / Rinne-Tomoe / Rinne Sharingan",
+  "_byakugan_help": "Each byakugan entry defines Byakugan -\u003e Tenseigan -\u003e TCM progression",
+  "_byakugan_tcm_help": "tcm_armor_texture: Path to the armor texture applied to body/legs model when TCM is active. tcm_particle_color: Hex ARGB color for aura particles (e.g. 0x20E0FFFF for teal).",
+  "_texture_help": "Use built-in textures (e.g. mangekyo_itachi) or custom resource pack textures",
+  "_tomoe_help": "Tomoe textures are optional - if not specified, default tomoe textures are used",
+  "_rinnegan_help": "rinnegan_texture \u003d Pure Rinnegan (both eyes). rinne_tomoe_texture \u003d Rinne-Tomoe (one Rinnegan + one EMS, unique per MS pattern). rinne_sharingan_texture \u003d Rinne Sharingan (nine-tomoe forehead eye from Ten Tails/Chakra Fruit). All three are separate forms and each needs its own texture if used.",
+  "_rinne_tomoe_help": "rinne_tomoe_abilities: First entry \u003d V key (fixed), remaining entries \u003d C key cycling pool. Leave empty to use default (Amenotejikara + standard Rinnegan cycle).",
+  "_abilities_help": "Use _available_abilities for Sharingan eyes, _available_byakugan_abilities for Byakugan eyes, _available_ketsuryugan_abilities for Ketsuryugan eyes",
+  "_available_abilities": [
+    "amaterasu",
+    "tsukuyomi",
+    "kamui",
+    "limbo",
+    "kotoamatsukami",
+    "amenotejikara",
+    "hinokagutsuchi",
+    "bishamonten",
+    "raijin",
+    "jikan_modoshi",
+    "yachihoko",
+    "kuroyume",
+    "mirage_crow",
+    "coercion",
+    "mirror_heaven_earth",
+    "shackling_stakes",
+    "izanagi",
+    "izanami"
+  ],
+  "_available_byakugan_abilities": [
+    "byakugan_vision",
+    "vacuum_palm",
+    "eight_trigrams_64_palms",
+    "kaiten"
+  ],
+  "_available_ketsuryugan_abilities": [
+    "exploding_human",
+    "blood_transformation",
+    "blood_prison",
+    "blood_dragon"
+  ],
+  "_available_rinnegan_abilities": [
+    "shinra_tensei",
+    "bansho_tenin",
+    "preta_path",
+    "animal_path",
+    "naraka_path",
+    "outer_path",
+    "deva_path"
+  ],
+  "_available_susanoo_colors": [
+    "red",
+    "blue",
+    "green",
+    "purple",
+    "orange",
+    "yellow",
+    "gold",
+    "black",
+    "white",
+    "pink"
+  ],
+  "_builtin_ms_patterns": [
+    "itachi",
+    "sasuke",
+    "madara",
+    "obito",
+    "shisui",
+    "izuna",
+    "indra",
+    "fugaku",
+    "baru",
+    "naori",
+    "rai",
+    "naka",
+    "nanashi"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "talentbound:crest_lee_maito"
+    },
+    "title": {
+      "text": "Clan Lee / Maito"
+    },
+    "description": {
+      "text": "Konohagakure | Hiper-Taijutsu / Ocho Puertas Internas"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "talentbound:bienvenido_shinobi",
+  "criteria": {
+    "obtenido": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

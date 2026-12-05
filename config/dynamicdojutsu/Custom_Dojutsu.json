@@ -1,0 +1,42 @@
+{
+  "custom_sharingan": {
+    "obito_kamui": {
+      "display_name": "Obito's Mangekyo (Kamui)",
+      "player_name": "Server",
+      "player_uuid": "00000000-0000-0000-0000-000000000000",
+      "allow_others": true,
+      "description": "Linaje Obito con Kamui en MS y EMS. Asignar con /dojutsu custom assign <jugador> obito_kamui",
+      "tomoe_1_texture": "",
+      "tomoe_2_texture": "",
+      "tomoe_3_texture": "",
+      "ms_texture": "dynamicdojutsu:textures/dynamic/ms/mangekyo_obito.png",
+      "ms_abilities": [
+        "kamui_snipe"
+      ],
+      "ems_texture": "dynamicdojutsu:textures/dynamic/ems/ems_obito.png",
+      "ems_abilities": [
+        "kamui_snipe",
+        "susanoo"
+      ],
+      "rinnegan_texture": "dynamicdojutsu:textures/dynamic/rinnegan/rinnegan_activated.png",
+      "rinnegan_abilities": [
+        "shinra_tensei",
+        "bansho_tenin",
+        "preta_path"
+      ],
+      "rinne_tomoe_texture": "",
+      "rinne_tomoe_abilities": [],
+      "rinne_sharingan_texture": "dynamicdojutsu:textures/dynamic/rinnegan/rinne_sharingan.png",
+      "can_evolve_to_rinnegan": true,
+      "can_evolve_to_ms": true,
+      "ms_random_fallback": false,
+      "can_evolve_to_ems": true,
+      "susanoo_color": "blue"
+    }
+  },
+  "custom_byakugan": {},
+  "custom_ketsuryugan": {},
+  "custom_ability_names": {},
+  "_comment": "Linajes custom de Ninja's Rise. Ver /dojutsu custom list|info|assign.",
+  "_abilities_help": "IDs validas: amaterasu, tsukuyomi, kamui, kamui_snipe, limbo, kotoamatsukami, amenotejikara, hinokagutsuchi, bishamonten, raijin, jikan_modoshi, yachihoko, kuroyume, mirage_crow, coercion, mirror_heaven_earth, shackling_stakes, izanagi, izanami, susanoo"
+}

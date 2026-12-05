@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0",
+  "description": "Mangekyo Sharingan awakening pool.",
+  "mangekyo_items": [
+    {
+      "modid": "narutomod",
+      "items": [
+        "narutomod:mangekyosharinganhelmet",
+        "narutomod:mangekyosharinganobitohelmet"
+      ]
+    }
+  ]
+}

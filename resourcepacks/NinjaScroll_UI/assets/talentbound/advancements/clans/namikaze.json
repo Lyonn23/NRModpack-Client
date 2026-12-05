@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "talentbound:crest_namikaze"
+    },
+    "title": {
+      "text": "Clan Namikaze"
+    },
+    "description": {
+      "text": "Konohagakure | Asesino de Hiper-Velocidad / Espacio-Tiempo"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "talentbound:bienvenido_shinobi",
+  "criteria": {
+    "obtenido": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

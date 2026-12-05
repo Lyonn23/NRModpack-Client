@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "talentbound:crest_hiruko"
+    },
+    "title": {
+      "text": "Linaje de Hiruko (Meiton)"
+    },
+    "description": {
+      "text": "Shinobi Renegado | Absorción y Descarga de Chakra (Meiton)"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "talentbound:bienvenido_shinobi",
+  "criteria": {
+    "obtenido": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

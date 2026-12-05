@@ -1,0 +1,484 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "modded_entity",
+    "box_uv": true
+  },
+  "name": "crystal_lance",
+  "model_identifier": "model_crystal_lance",
+  "visible_box": [
+    3,
+    3,
+    0
+  ],
+  "variable_placeholders": "",
+  "variable_placeholder_buttons": [],
+  "timeline_setups": [],
+  "unhandled_root_fields": {},
+  "resolution": {
+    "width": 64,
+    "height": 64
+  },
+  "elements": [
+    {
+      "name": "shaft_a",
+      "box_uv": true,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        -0.7,
+        7.3,
+        -4.5
+      ],
+      "to": [
+        0.7,
+        8.7,
+        11.5
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0.0,
+        8.0,
+        3.5
+      ],
+      "uv_offset": [
+        0,
+        0
+      ],
+      "type": "cube",
+      "uuid": "52cd7dd6-9e0a-4a63-9e0f-5d3a644cc767",
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "shaft_b",
+      "box_uv": true,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        -0.7,
+        7.3,
+        -4.5
+      ],
+      "to": [
+        0.7,
+        8.7,
+        11.5
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0.0,
+        8.0,
+        3.5
+      ],
+      "uv_offset": [
+        0,
+        0
+      ],
+      "type": "cube",
+      "uuid": "80101e1c-b0cc-403d-9654-5996fbfff363",
+      "rotation": [
+        0.0,
+        0.0,
+        45.0
+      ],
+      "inflate": 0.02
+    },
+    {
+      "name": "collar_cube",
+      "box_uv": true,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        -1.3,
+        6.7,
+        -6.5
+      ],
+      "to": [
+        1.3,
+        9.3,
+        -4.5
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0.0,
+        8.0,
+        -5.5
+      ],
+      "uv_offset": [
+        37,
+        0
+      ],
+      "type": "cube",
+      "uuid": "ac82c25b-cfe3-40f7-b401-6aee7cfef2db",
+      "rotation": [
+        0.0,
+        0.0,
+        45.0
+      ]
+    },
+    {
+      "name": "blade_base_a",
+      "box_uv": true,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        -1.2,
+        6.8,
+        -11.5
+      ],
+      "to": [
+        1.2,
+        9.2,
+        -6.5
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0.0,
+        8.0,
+        -9.0
+      ],
+      "uv_offset": [
+        48,
+        0
+      ],
+      "type": "cube",
+      "uuid": "55516ca8-3901-4b49-9615-217b8705d331",
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "blade_base_b",
+      "box_uv": true,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        -1.2,
+        6.8,
+        -11.5
+      ],
+      "to": [
+        1.2,
+        9.2,
+        -6.5
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0.0,
+        8.0,
+        -9.0
+      ],
+      "uv_offset": [
+        48,
+        0
+      ],
+      "type": "cube",
+      "uuid": "be61a63a-4dc4-470b-b2ac-e43c364e7608",
+      "rotation": [
+        0.0,
+        0.0,
+        45.0
+      ],
+      "inflate": 0.02
+    },
+    {
+      "name": "blade_mid",
+      "box_uv": true,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        -0.85,
+        7.15,
+        -15.0
+      ],
+      "to": [
+        0.85,
+        8.85,
+        -11.2
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0.0,
+        8.0,
+        -13.0
+      ],
+      "uv_offset": [
+        0,
+        19
+      ],
+      "type": "cube",
+      "uuid": "d1b47d84-d251-4dcb-947d-f383e75cc848",
+      "rotation": [
+        0.0,
+        0.0,
+        45.0
+      ]
+    },
+    {
+      "name": "blade_tip",
+      "box_uv": true,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        -0.45,
+        7.55,
+        -18.2
+      ],
+      "to": [
+        0.45,
+        8.45,
+        -14.8
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0.0,
+        8.0,
+        -16.5
+      ],
+      "uv_offset": [
+        13,
+        19
+      ],
+      "type": "cube",
+      "uuid": "daaefe7c-548c-4de8-986e-a2e7f648158a",
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "pommel_cube",
+      "box_uv": true,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        -0.9,
+        7.1,
+        11.5
+      ],
+      "to": [
+        0.9,
+        8.9,
+        14.2
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0.0,
+        8.0,
+        12.8
+      ],
+      "uv_offset": [
+        24,
+        19
+      ],
+      "type": "cube",
+      "uuid": "a6ac0ac0-e76f-48e3-90c4-61110b91a75a",
+      "rotation": [
+        0.0,
+        0.0,
+        45.0
+      ]
+    }
+  ],
+  "outliner": [
+    {
+      "name": "lance_root",
+      "origin": [
+        0.0,
+        8.0,
+        0.0
+      ],
+      "color": 0,
+      "uuid": "466e7441-f06e-4dd0-8fb2-9f8662b84591",
+      "export": true,
+      "mirror_uv": false,
+      "isOpen": true,
+      "locked": false,
+      "visibility": true,
+      "autouv": 0,
+      "children": [
+        {
+          "name": "shaft",
+          "origin": [
+            0.0,
+            8.0,
+            3.5
+          ],
+          "color": 0,
+          "uuid": "4876fe9f-9904-4def-b9b4-d74adb7fea2d",
+          "export": true,
+          "mirror_uv": false,
+          "isOpen": true,
+          "locked": false,
+          "visibility": true,
+          "autouv": 0,
+          "children": [
+            "52cd7dd6-9e0a-4a63-9e0f-5d3a644cc767",
+            "80101e1c-b0cc-403d-9654-5996fbfff363"
+          ]
+        },
+        {
+          "name": "collar",
+          "origin": [
+            0.0,
+            8.0,
+            -5.5
+          ],
+          "color": 0,
+          "uuid": "2db617fa-61cd-4211-8c8e-4737693efdbd",
+          "export": true,
+          "mirror_uv": false,
+          "isOpen": true,
+          "locked": false,
+          "visibility": true,
+          "autouv": 0,
+          "children": [
+            "ac82c25b-cfe3-40f7-b401-6aee7cfef2db"
+          ]
+        },
+        {
+          "name": "spearhead",
+          "origin": [
+            0.0,
+            8.0,
+            -12.0
+          ],
+          "color": 0,
+          "uuid": "66e926b8-8e2d-4f3f-968a-b03b4963ad67",
+          "export": true,
+          "mirror_uv": false,
+          "isOpen": true,
+          "locked": false,
+          "visibility": true,
+          "autouv": 0,
+          "children": [
+            "55516ca8-3901-4b49-9615-217b8705d331",
+            "be61a63a-4dc4-470b-b2ac-e43c364e7608",
+            "d1b47d84-d251-4dcb-947d-f383e75cc848",
+            "daaefe7c-548c-4de8-986e-a2e7f648158a"
+          ]
+        },
+        {
+          "name": "pommel",
+          "origin": [
+            0.0,
+            8.0,
+            12.8
+          ],
+          "color": 0,
+          "uuid": "aec1ab19-0091-406a-adc6-744bcfa64d92",
+          "export": true,
+          "mirror_uv": false,
+          "isOpen": true,
+          "locked": false,
+          "visibility": true,
+          "autouv": 0,
+          "children": [
+            "a6ac0ac0-e76f-48e3-90c4-61110b91a75a"
+          ]
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "path": "c:\\Users\\Admin\\curseforge\\minecraft\\Instances\\Ninja's Rise\\resourcepacks\\NinjaScroll_UI\\assets\\talentbound\\textures\\entity\\crystal_lance.png",
+      "name": "crystal_lance.png",
+      "folder": "",
+      "namespace": "talentbound",
+      "id": "0",
+      "particle": false,
+      "render_mode": "default",
+      "render_sides": "auto",
+      "frame_time": 1,
+      "frame_order_type": "loop",
+      "frame_order": "",
+      "frame_interpolate": false,
+      "visible": true,
+      "mode": "bitmap",
+      "saved": true,
+      "uuid": "98ef5c7b-7c1f-493d-add2-31324d828f48",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAErElEQVR4nO3cv2vcZhjA8feKhmsKdjgrxRgM7VFuKoJrlsJBhwa6ZGw4KLTgzUMDTch/ESjtVrp561JvzVJIhsKBl8QgSgcTyOAQTCwfvhvcxUN5dXqvr95IJ+tOPkn3fj9LrNOvN3oevXr1SnobomTH3k5wdPJmOv1w+CI2378MXFFBx97OWC93Z3NLyGmz/Ip/GawtuL/TnPu7dZXtvidKZv6n6uIoIRh13F/pCbDMg7gK5e4UvD9HVEAdg/9QVb0pVfAyjlNYYy64/9IToC7B7zfb4921T6Zl/u3V3+L2+63ptGL+/ujor/Dvn1qfjfVlt/29tUWDX8RxK/0SULc2QCcqowpy1nKSnjjzog1Qst0oiCYzqGZipK03L9oAJepsbolWrzuZ2H8Tn1bM3/cnNdw7y/p7lWgDlH4JqEsbQNIDmKc6T0yUnK6rDdAQJXv64VeB/p+6+88flewI8hw3bMQVJW/HkOe4pzm3f6sWdwF1qQn8BXvy0vSb7dOktoJZw8y660hqe3Q2t2IJo+5GzAZp6ZeAOgT/OsmA6MGXxyIKTqzmkwH+8vef3aRLj5qnb6PV675TcybdjZSeADYH35TVrnh9/3F4udSDq878Z/ceBFryiIzgu5W5BBTdqq2jjhY02VgcDg7dVq8bxJYZ/D9f/1fddejrRwEOYg3P5OXKTwDba4JOFBQ9WGbwtd/Vn7GG86z5KfsJKnUXoAe/Lo+Di5K3dV+00msAW8/8vLdr16X0RmDdngWsmtITQLG9JrA6AQi+xQlA8C1PANoAlieAQk1gcQIQfIsTgOBbngC0ASxPAIWawOIEIPgWJwDBtzwBaANYngAKNUE5Sn8fwHPcxJcfbHkfoGyNfrM9MwBpFvniZda3dOot13llfbKVVa5H2tuzcnrb31vpBHSKCGpnc2tDmzzLs270RuvG6/uPz/IEVa6jTz+792C6/udf353OGw4Oc5VHD74NGvqHGaYrHAR1oM/m/fLlYP9J7MsZOZ0lrVytXnfDDHrech0Y5fnglx9WugZoZF2DbefTBgFg723gsbdznjGK180iCnLs7Vzoo175l8GNBbe3lHKvfEfQsnrqin4hlB7GgnsC69pTV9dyVyoBlnUQi65hCH4BCbDM4Be5H4Jf0Kdhy/p6t+gkM0cawYLfBlb1jOo32+dJ3dnP/x1mrPnRuexi/nX8Mrbunbd/WnV34FRlRMy0QY+vwhxhQ3r+apIA33/73frB/pORTIiEYVSEGL9Uff/rQoiReCus4sgzKOkAKuqsV7/rT++i32NnoHyapj9M2fb3wjOq32xfzBowUW73m48/1bd/kbSc3P6PnS/kdm8kPLhZb/W6I/nH7ajcw8HhKJx/EvtGfhJsIcTuyXTghFHY/z/H8G11fxgUBlA/iOrgqATQA2G2CeTBlAc5bXmVAJ7jXhRZcNVR5DnuecHbvSlsuwQYo0dMgxnOG0x/nySGNtSIWt4ciiR2NkZn1KI9e2lsC9h1PA0s9AwyESAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA9fQfJUgYl6Zv0dYAAAAASUVORK5CYII="
+    }
+  ],
+  "animations": [
+    {
+      "uuid": "214bed42-55d8-42eb-a723-308cfdeabc80",
+      "name": "anim_flight",
+      "loop": "loop",
+      "override": false,
+      "length": 0.8,
+      "snapping": 24,
+      "selected": false,
+      "anim_time_update": "",
+      "blend_weight": "",
+      "start_delay": "",
+      "loop_delay": "",
+      "animators": {
+        "466e7441-f06e-4dd0-8fb2-9f8662b84591": {
+          "name": "lance_root",
+          "type": "bone",
+          "keyframes": [
+            {
+              "channel": "rotation",
+              "data_points": [
+                {
+                  "x": "0",
+                  "y": "0",
+                  "z": "0"
+                }
+              ],
+              "uuid": "85564a5c-ea4a-42cf-af13-0f0070aa0a8a",
+              "time": 0.0,
+              "color": -1,
+              "interpolation": "catmullrom"
+            },
+            {
+              "channel": "rotation",
+              "data_points": [
+                {
+                  "x": "0",
+                  "y": "0",
+                  "z": "180"
+                }
+              ],
+              "uuid": "76bca01e-e10e-4f86-bea3-77eca1ee33d1",
+              "time": 0.4,
+              "color": -1,
+              "interpolation": "catmullrom"
+            },
+            {
+              "channel": "rotation",
+              "data_points": [
+                {
+                  "x": "0",
+                  "y": "0",
+                  "z": "360"
+                }
+              ],
+              "uuid": "0995f9dc-a511-464f-8b3f-d203b60349ab",
+              "time": 0.8,
+              "color": -1,
+              "interpolation": "catmullrom"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

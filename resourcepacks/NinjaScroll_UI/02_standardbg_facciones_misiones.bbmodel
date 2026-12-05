@@ -1,0 +1,148 @@
+{
+  "meta": {
+    "format_version": "4.5",
+    "creation_time": 1794726600,
+    "model_format": "free",
+    "box_uv": false
+  },
+  "name": "02_standardbg_facciones_misiones",
+  "geometry_name": "02_standardbg_facciones_misiones",
+  "resolution": {
+    "width": 256,
+    "height": 256
+  },
+  "elements": [
+    {
+      "name": "scroll_parchment",
+      "from": [
+        -128,
+        0,
+        -98
+      ],
+      "to": [
+        128,
+        0.5,
+        97
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            256,
+            195
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            256,
+            195
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "cbcf0b4a-dbe7-42a0-9002-2f9da9c032bc"
+    },
+    {
+      "name": "top_scroll_cylinder",
+      "from": [
+        -128,
+        0.5,
+        81
+      ],
+      "to": [
+        128,
+        4.5,
+        97
+      ],
+      "origin": [
+        0,
+        2.5,
+        89
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            256,
+            16
+          ],
+          "texture": 0
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            256,
+            6
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "3e096db3-2eb1-40b9-bac6-35d79676bda9"
+    },
+    {
+      "name": "bottom_scroll_hem",
+      "from": [
+        -128,
+        0.2,
+        -98
+      ],
+      "to": [
+        128,
+        1.5,
+        -91
+      ],
+      "origin": [
+        0,
+        0.8,
+        -94.5
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            188,
+            256,
+            195
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "fe1afdc2-4b96-4d9e-b1ff-61558d074212"
+    }
+  ],
+  "outliner": [
+    {
+      "name": "02_standardbg_facciones_misiones",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "children": []
+    }
+  ],
+  "textures": [
+    {
+      "name": "02_standardbg_facciones_misiones",
+      "folder": "container",
+      "namespace": "minecraft",
+      "id": "0",
+      "particle": false,
+      "render_mode": "default",
+      "saved": true,
+      "uuid": "d0bc07bd-94ec-4788-a177-c9ce15db174e",
+      "source": "data:image/png;base64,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"
+    }
+  ]
+}

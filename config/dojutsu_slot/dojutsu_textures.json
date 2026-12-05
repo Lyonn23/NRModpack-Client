@@ -1,0 +1,156 @@
+{
+  "textures": {
+    "narutomod:tenseiganhelmet": {
+      "default": "narutomod:textures/tenseiganhelmet.png",
+      "left_eye": "dojutsu_slot:textures/models/armor/tenseigan/tenseiganhelmet_left.png",
+      "right_eye": "dojutsu_slot:textures/models/armor/tenseigan/tenseiganhelmet_right.png"
+    },
+    "ahznbcursemarkaddon:mangekyo_sharingan_madarahelmet": {
+      "default": "ahznbcursemarkaddon:textures/dojutsu/ms/madara/helmet.png",
+      "left_eye": "dojutsu_slot:textures/compat/ahznbcursemarkaddon/ms/madara/helmet_left.png",
+      "right_eye": "dojutsu_slot:textures/compat/ahznbcursemarkaddon/ms/madara/helmet_right.png"
+    },
+    "ahznbcursemarkaddon:blue_rinneganhelmet": {
+      "default": "ahznbcursemarkaddon:textures/dojutsu/rinnegan/blue/helmet",
+      "left_eye": "dojutsu_slot:textures/compat/ahznbcursemarkaddon/rinnegan/blue/helmet_left.png",
+      "right_eye": "dojutsu_slot:textures/compat/ahznbcursemarkaddon/rinnegan/blue/helmet_right.png"
+    },
+    "narutomod:mangekyosharinganhelmet": {
+      "default": "narutomod:textures/mangekyosharinganhelmet_sasuke.png",
+      "left_eye": "dojutsu_slot:textures/models/armor/sharingan/mangekyosharinganhelmet_sasuke_left.png",
+      "right_eye": "dojutsu_slot:textures/models/armor/sharingan/mangekyosharinganhelmet_sasuke_right.png"
+    },
+    "narutomod:mangekyosharinganeternalhelmet": {
+      "default": "narutomod:textures/mangekyosharinganhelmet_eternal.png",
+      "left_eye": "dojutsu_slot:textures/models/armor/sharingan/mangekyosharinganhelmet_eternal_left.png",
+      "right_eye": "dojutsu_slot:textures/models/armor/sharingan/mangekyosharinganhelmet_eternal_right.png"
+    },
+    "ahznbcursemarkaddon:red_rinneganhelmet": {
+      "default": "ahznbcursemarkaddon:textures/dojutsu/rinnegan/red/helmet.png",
+      "left_eye": "dojutsu_slot:textures/compat/ahznbcursemarkaddon/rinnegan/red/helmet_left.png",
+      "right_eye": "dojutsu_slot:textures/compat/ahznbcursemarkaddon/rinnegan/red/helmet_right.png"
+    },
+    "ahznbcursemarkaddon:yashi_eyehelmet": {
+      "default": "ahznbcursemarkaddon:textures/dojutsu/random/yashi/helmet.png",
+      "left_eye": "dojutsu_slot:textures/compat/ahznbcursemarkaddon/random/yashi/helmet_left.png",
+      "right_eye": "dojutsu_slot:textures/compat/ahznbcursemarkaddon/random/yashi/helmet_right.png"
+    },
+    "dojutsu_addon:close_eye_helmet": {
+      "default": "dojutsu_addon:textures/models/armor/closeeyes.png",
+      "left_eye": "dojutsu_addon:textures/models/armor/closeeyes_left.png",
+      "right_eye": "dojutsu_addon:textures/models/armor/closeeyes_right.png"
+    },
+    "ahznbcursemarkaddon:e_mangekyo_sharingan_infernohelmet": {
+      "default": "ahznbcursemarkaddon:textures/dojutsu/ms/robberto/ems/helmet.png",
+      "left_eye": "dojutsu_slot:textures/compat/ahznbcursemarkaddon/ms/robberto/ems/helmet_left.png",
+      "right_eye": "dojutsu_slot:textures/compat/ahznbcursemarkaddon/ms/robberto/ems/helmet_right.png"
+    },
+    "dojutsu_addon:sharingan_one_tomoe_helmet": {
+      "default": "dojutsu_addon:textures/models/armor/sharinganhelmet_onetomoe.png",
+      "left_eye": "dojutsu_addon:textures/models/armor/sharinganhelmet_onetomoe_left.png",
+      "right_eye": "dojutsu_addon:textures/models/armor/sharinganhelmet_onetomoe_right.png"
+    },
+    "ahznbcursemarkaddon:fake_kokuganhelmet": {
+      "default": "ahznbcursemarkaddon:textures/dojutsu/boruto/kawaki/helmet.png",
+      "left_eye": "dojutsu_slot:textures/compat/ahznbcursemarkaddon/boruto/kawaki/helmet_left.png",
+      "right_eye": "dojutsu_slot:textures/compat/ahznbcursemarkaddon/boruto/kawaki/helmet_right.png"
+    },
+    "ahznbcursemarkaddon:mangekyo_sharingan_infernohelmet": {
+      "default": "ahznbcursemarkaddon:textures/dojutsu/ms/robberto/one/helmet.png",
+      "left_eye": "dojutsu_slot:textures/compat/ahznbcursemarkaddon/ms/robberto/one/helmet_left.png",
+      "right_eye": "dojutsu_slot:textures/compat/ahznbcursemarkaddon/ms/robberto/one/helmet_right.png"
+    },
+    "ahznbcursemarkaddon:ratja_eyehelmet": {
+      "default": "ahznbcursemarkaddon:textures/dojutsu/ms/tyler/helmet2.png",
+      "left_eye": "dojutsu_slot:textures/compat/ahznbcursemarkaddon/ms/tyler/helmet2_left.png",
+      "right_eye": "dojutsu_slot:textures/compat/ahznbcursemarkaddon/ms/tyler/helmet2_right.png"
+    },
+    "ahznbcursemarkaddon:ketsuryuganoffhelmet": {
+      "default": "ahznbcursemarkaddon:textures/dojutsu/ketsuryugan/helmet.png",
+      "left_eye": "dojutsu_slot:textures/compat/ahznbcursemarkaddon/ketsuryugan/helmet_left.png",
+      "right_eye": "dojutsu_slot:textures/compat/ahznbcursemarkaddon/ketsuryugan/helmet_right.png"
+    },
+    "ahznbcursemarkaddon:jouganhelmet": {
+      "default": "ahznbcursemarkaddon:textures/dojutsu/boruto/jougan/helmet.png",
+      "left_eye": "dojutsu_slot:textures/compat/ahznbcursemarkaddon/boruto/jougan/helmet_left.png",
+      "right_eye": "dojutsu_slot:textures/compat/ahznbcursemarkaddon/boruto/jougan/helmet_right.png"
+    },
+    "ahznbcursemarkaddon:mangekyo_sharingan_pretahelmet": {
+      "default": "ahznbcursemarkaddon:textures/dojutsu/ms/whyhellothere/helmet.png",
+      "left_eye": "dojutsu_slot:textures/compat/ahznbcursemarkaddon/ms/robberto/2/helmet_left.png",
+      "right_eye": "dojutsu_slot:textures/compat/ahznbcursemarkaddon/ms/robberto/2/helmet_right.png"
+    },
+    "narutomod:mangekyosharinganobitohelmet": {
+      "default": "narutomod:textures/mangekyosharinganhelmet_obito.png",
+      "left_eye": "dojutsu_slot:textures/models/armor/sharingan/mangekyosharinganhelmet_obito_left.png",
+      "right_eye": "dojutsu_slot:textures/models/armor/sharingan/mangekyosharinganhelmet_obito_right.png"
+    },
+    "narutomod:sharinganhelmet": {
+      "default": "narutomod:textures/sharinganhelmet.png",
+      "left_eye": "dojutsu_slot:textures/models/armor/sharingan/sharinganhelmet_left.png",
+      "right_eye": "dojutsu_slot:textures/models/armor/sharingan/sharinganhelmet_right.png"
+    },
+    "ahznbcursemarkaddon:eyehelmet": {
+      "default": "ahznbcursemarkaddon:textures/dojutsu/boruto/base/helmet.png",
+      "left_eye": "dojutsu_slot:textures/compat/ahznbcursemarkaddon/boruto/base/helmet_left.png",
+      "right_eye": "dojutsu_slot:textures/compat/ahznbcursemarkaddon/boruto/base/helmet_right.png"
+    },
+    "narutomod:madara_rinneganhelmet": {
+      "default": "narutomod:textures/rinneganhelmet.png",
+      "left_eye": "dojutsu_slot:textures/models/armor/rinnegan/rinneganhelmet_left.png",
+      "right_eye": "dojutsu_slot:textures/models/armor/rinnegan/rinneganhelmet_right.png"
+    },
+    "ahznbcursemarkaddon:glass_eyehelmet": {
+      "default": "ahznbcursemarkaddon:textures/dojutsu/boruto/glass/helmet.png",
+      "left_eye": "dojutsu_slot:textures/compat/ahznbcursemarkaddon/boruto/glass/helmet_left.png",
+      "right_eye": "dojutsu_slot:textures/compat/ahznbcursemarkaddon/boruto/glass/helmet_right.png"
+    },
+    "ahznbcursemarkaddon:dudu_rinneganhelmet": {
+      "default": "ahznbcursemarkaddon:textures/dojutsu/rinnegan/dudu/helmet",
+      "left_eye": "dojutsu_slot:textures/compat/ahznbcursemarkaddon/rinnegan/dudu/helmet_left.png",
+      "right_eye": "dojutsu_slot:textures/compat/ahznbcursemarkaddon/rinnegan/dudu/helmet_right.png"
+    },
+    "narutomod:rinneganhelmet": {
+      "default": "narutomod:textures/rinneganhelmet.png",
+      "left_eye": "dojutsu_slot:textures/models/armor/rinnegan/rinneganhelmet_left.png",
+      "right_eye": "dojutsu_slot:textures/models/armor/rinnegan/rinneganhelmet_right.png"
+    },
+    "narutomod:byakuganhelmet": {
+      "default": "narutomod:textures/byakuganhelmet.png",
+      "left_eye": "dojutsu_slot:textures/models/armor/byakugan/byakuganhelmet_left.png",
+      "right_eye": "dojutsu_slot:textures/models/armor/byakugan/byakuganhelmet_right.png"
+    },
+    "dojutsu_addon:rinnegan_tomoe_helmet": {
+      "default": "dojutsu_addon:textures/models/armor/rinneganhelmet_tomoe.png",
+      "left_eye": "dojutsu_addon:textures/models/armor/rinneganhelmet_tomoe_left.png",
+      "right_eye": "dojutsu_addon:textures/models/armor/rinneganhelmet_tomoe_right.png"
+    },
+    "ahznbcursemarkaddon:kinganhelmet": {
+      "default": "ahznbcursemarkaddon:textures/dojutsu/boruto/dourado/helmet.png",
+      "left_eye": "dojutsu_slot:textures/compat/ahznbcursemarkaddon/boruto/dourado/helmet_left.png",
+      "right_eye": "dojutsu_slot:textures/compat/ahznbcursemarkaddon/boruto/dourado/helmet_right.png"
+    },
+    "ahznbcursemarkaddon:byakusharinganhelmet": {
+      "default": "ahznbcursemarkaddon:textures/dojutsu/sharingan/byakusharinganhelmet/helmet",
+      "left_eye": "dojutsu_slot:textures/compat/ahznbcursemarkaddon/sharingan/byakusharinganhelmet/helmet_left.png",
+      "right_eye": "dojutsu_slot:textures/compat/ahznbcursemarkaddon/sharingan/byakusharinganhelmet/helmet_right.png"
+    },
+    "ahznbcursemarkaddon:mangekyo_sharingan_magicianshelmet": {
+      "default": "ahznbcursemarkaddon:textures/dojutsu/ms/whyhellothere/helmet.png",
+      "left_eye": "dojutsu_slot:textures/compat/ahznbcursemarkaddon/ms/whyhellothere/helmet_left.png",
+      "right_eye": "dojutsu_slot:textures/compat/ahznbcursemarkaddon/ms/whyhellothere/helmet_right.png"
+    },
+    "ahznbcursemarkaddon:ketsuryugan_onhelmet": {
+      "default": "ahznbcursemarkaddon:textures/dojutsu/ketsuryugan/helmet2.png",
+      "left_eye": "dojutsu_slot:textures/compat/ahznbcursemarkaddon/ketsuryugan/helmet2_left.png",
+      "right_eye": "dojutsu_slot:textures/compat/ahznbcursemarkaddon/ketsuryugan/helmet2_right.png"
+    },
+    "dojutsu_addon:sharingan_two_tomoe_helmet": {
+      "default": "dojutsu_addon:textures/models/armor/sharinganhelmet_twotomoe.png",
+      "left_eye": "dojutsu_addon:textures/models/armor/sharinganhelmet_twotomoe_left.png",
+      "right_eye": "dojutsu_addon:textures/models/armor/sharinganhelmet_twotomoe_right.png"
+    }
+  },
+  "version": "1.0.0",
+  "description": "Dojutsu Slot Texture Configuration"
+}

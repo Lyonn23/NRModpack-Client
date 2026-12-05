@@ -1,0 +1,587 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "modded_entity",
+    "box_uv": true
+  },
+  "name": "hozuki_suika_body",
+  "model_identifier": "model_hozuki_suika_body",
+  "visible_box": [
+    3,
+    3,
+    0
+  ],
+  "variable_placeholders": "",
+  "variable_placeholder_buttons": [],
+  "timeline_setups": [],
+  "unhandled_root_fields": {},
+  "resolution": {
+    "width": 64,
+    "height": 64
+  },
+  "elements": [
+    {
+      "name": "head_cube",
+      "box_uv": true,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        -4.0,
+        24.0,
+        -4.0
+      ],
+      "to": [
+        4.0,
+        32.0,
+        4.0
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0.0,
+        24.0,
+        0.0
+      ],
+      "uv_offset": [
+        0,
+        0
+      ],
+      "type": "cube",
+      "uuid": "5b382d6b-4104-463d-a3c5-7e2d39dc7387"
+    },
+    {
+      "name": "torso_cube",
+      "box_uv": true,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        -4.0,
+        12.0,
+        -2.0
+      ],
+      "to": [
+        4.0,
+        24.0,
+        2.0
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0.0,
+        18.0,
+        0.0
+      ],
+      "uv_offset": [
+        33,
+        0
+      ],
+      "type": "cube",
+      "uuid": "9d6c9e9c-6990-4ec2-8f8c-dbbb142faf66"
+    },
+    {
+      "name": "arm_l",
+      "box_uv": true,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        4.0,
+        12.0,
+        -2.0
+      ],
+      "to": [
+        8.0,
+        24.0,
+        2.0
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        5.0,
+        22.0,
+        0.0
+      ],
+      "uv_offset": [
+        0,
+        17
+      ],
+      "type": "cube",
+      "uuid": "8109bc2d-fce4-43cd-9060-039c788dd16d"
+    },
+    {
+      "name": "arm_r",
+      "box_uv": true,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        -8.0,
+        12.0,
+        -2.0
+      ],
+      "to": [
+        -4.0,
+        24.0,
+        2.0
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        -5.0,
+        22.0,
+        0.0
+      ],
+      "uv_offset": [
+        0,
+        17
+      ],
+      "type": "cube",
+      "uuid": "9fa3a882-1f40-4d57-ac62-fe1c8218cf5e"
+    },
+    {
+      "name": "leg_l",
+      "box_uv": true,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        0.0,
+        0.0,
+        -2.0
+      ],
+      "to": [
+        4.0,
+        12.0,
+        2.0
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        2.0,
+        12.0,
+        0.0
+      ],
+      "uv_offset": [
+        17,
+        17
+      ],
+      "type": "cube",
+      "uuid": "52a473a7-4b80-43a9-9981-d1b09bd3d3c5"
+    },
+    {
+      "name": "leg_r",
+      "box_uv": true,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        -4.0,
+        0.0,
+        -2.0
+      ],
+      "to": [
+        0.0,
+        12.0,
+        2.0
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        -2.0,
+        12.0,
+        0.0
+      ],
+      "uv_offset": [
+        17,
+        17
+      ],
+      "type": "cube",
+      "uuid": "7a0b1e58-b8ff-4858-aeeb-634c0fa77a41"
+    },
+    {
+      "name": "water_ripples_cube",
+      "box_uv": true,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        -5.0,
+        0.0,
+        -5.0
+      ],
+      "to": [
+        5.0,
+        0.8,
+        5.0
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        0.0,
+        0.4,
+        0.0
+      ],
+      "uv_offset": [
+        0,
+        34
+      ],
+      "type": "cube",
+      "uuid": "87b65b55-1302-4bb9-8661-75b092572740"
+    }
+  ],
+  "outliner": [
+    {
+      "name": "root",
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": 0,
+      "uuid": "58fa5c57-183b-4b24-b6a7-b64ff252d201",
+      "export": true,
+      "mirror_uv": false,
+      "isOpen": true,
+      "locked": false,
+      "visibility": true,
+      "autouv": 0,
+      "children": [
+        {
+          "name": "torso",
+          "origin": [
+            0.0,
+            12.0,
+            0.0
+          ],
+          "color": 0,
+          "uuid": "e87403dd-8628-4c40-be72-3ce5c1411110",
+          "export": true,
+          "mirror_uv": false,
+          "isOpen": true,
+          "locked": false,
+          "visibility": true,
+          "autouv": 0,
+          "children": [
+            "9d6c9e9c-6990-4ec2-8f8c-dbbb142faf66",
+            {
+              "name": "head",
+              "origin": [
+                0.0,
+                24.0,
+                0.0
+              ],
+              "color": 0,
+              "uuid": "4728b3b3-b283-4844-88a1-c0ffa8707657",
+              "export": true,
+              "mirror_uv": false,
+              "isOpen": true,
+              "locked": false,
+              "visibility": true,
+              "autouv": 0,
+              "children": [
+                "5b382d6b-4104-463d-a3c5-7e2d39dc7387"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "left_arm",
+          "origin": [
+            5.0,
+            22.0,
+            0.0
+          ],
+          "color": 0,
+          "uuid": "9575503a-6b91-4348-a4aa-6e2f21af9d76",
+          "export": true,
+          "mirror_uv": false,
+          "isOpen": true,
+          "locked": false,
+          "visibility": true,
+          "autouv": 0,
+          "children": [
+            "8109bc2d-fce4-43cd-9060-039c788dd16d"
+          ],
+          "rotation": [
+            -6.0,
+            0.0,
+            -6.0
+          ]
+        },
+        {
+          "name": "right_arm",
+          "origin": [
+            -5.0,
+            22.0,
+            0.0
+          ],
+          "color": 0,
+          "uuid": "7e68a0c8-7da4-4597-9944-b6b06f8f4f7c",
+          "export": true,
+          "mirror_uv": false,
+          "isOpen": true,
+          "locked": false,
+          "visibility": true,
+          "autouv": 0,
+          "children": [
+            "9fa3a882-1f40-4d57-ac62-fe1c8218cf5e"
+          ],
+          "rotation": [
+            6.0,
+            0.0,
+            6.0
+          ]
+        },
+        {
+          "name": "left_leg",
+          "origin": [
+            2.0,
+            12.0,
+            0.0
+          ],
+          "color": 0,
+          "uuid": "a9cc0f0a-ecc5-40a4-baf6-3c4e0866a7dc",
+          "export": true,
+          "mirror_uv": false,
+          "isOpen": true,
+          "locked": false,
+          "visibility": true,
+          "autouv": 0,
+          "children": [
+            "52a473a7-4b80-43a9-9981-d1b09bd3d3c5"
+          ]
+        },
+        {
+          "name": "right_leg",
+          "origin": [
+            -2.0,
+            12.0,
+            0.0
+          ],
+          "color": 0,
+          "uuid": "8223ee96-133e-4dea-8ca0-0b25f34ef391",
+          "export": true,
+          "mirror_uv": false,
+          "isOpen": true,
+          "locked": false,
+          "visibility": true,
+          "autouv": 0,
+          "children": [
+            "7a0b1e58-b8ff-4858-aeeb-634c0fa77a41"
+          ]
+        },
+        {
+          "name": "water_ripples",
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": 0,
+          "uuid": "e5f453e8-c1a7-4216-9525-c859d8e89bd8",
+          "export": true,
+          "mirror_uv": false,
+          "isOpen": true,
+          "locked": false,
+          "visibility": true,
+          "autouv": 0,
+          "children": [
+            "87b65b55-1302-4bb9-8661-75b092572740"
+          ]
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "path": "c:\\Users\\Admin\\curseforge\\minecraft\\Instances\\Ninja's Rise\\resourcepacks\\NinjaScroll_UI\\assets\\talentbound\\textures\\entity\\hozuki_suika_body.png",
+      "name": "hozuki_suika_body.png",
+      "folder": "",
+      "namespace": "talentbound",
+      "id": "0",
+      "particle": false,
+      "render_mode": "default",
+      "render_sides": "auto",
+      "frame_time": 1,
+      "frame_order_type": "loop",
+      "frame_order": "",
+      "frame_interpolate": false,
+      "visible": true,
+      "mode": "bitmap",
+      "saved": true,
+      "uuid": "b987a763-976e-4813-9ed8-9ef6fe08ecb8",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAACGElEQVR4nO2Zv0sDMRTHX464i4sOhQ6CIHRzsxWsmzjZQSj4Bzh1c7q5U7dO/Rsc2tHNHvhj61YQCg6FDrqIs4typSf4uNzL3eWa07zP0ibvJS95zTfJXQUQ+NPPUTB7/ykvJs/Lz8t2HcL6470tSLI/tnbOqRg2Y0rKIQqEg0T1lD0L64wpKQdVkKg+grKnYZ0xBeXAEpgVvxxxktOCY1b98Uh3T5BlWI64TQD7ibHT+ichKQfVxPCOrLLPNRKA26RNuq5/pj2gPnxdLicchJpEhM6RhCVAHXPYnudYFHk3ubz2cHA4yZWD+CWN0fVPTEBd4xeeDvq7cY1rV50X1cRUg40bHN60VL66EsD+825TnYAqCp4U7Kyy0Qi/X9+9PagGQw02bnAsgWH5JdC8velCuxeMVyuheXrhhxIYOyWBoAA7S6D1B06BIu22JeA8AmeAOpJM3OyyvCQpCokrqAcNHUz0YS0BC+LBxMTDjU4f60KA6xLwU76MwP7hZEz0AZaQlF6p8rLOQB+2kJRedfRsog9bCEqvVDlOAln6AEtIlsCEJTBiCQCfAsCnwAo+BYAvQuDSRch5hG4Gnj6+7k1m63BTHJUh+zKNc/iHSJK9d7LdSONXBjxwHJml0XTQ/1WuXXVy+dnEA8fxwHE8cByZpZGulsuoeYwHjiNcvwgJ0xMzTVkSxTAMwzAMwzAMwzAMwzDwP/gG1nFpSEYMY38AAAAASUVORK5CYII="
+    }
+  ],
+  "animations": [
+    {
+      "uuid": "6c4a8667-a6bc-4c26-8364-682458892b91",
+      "name": "anim_idle",
+      "loop": "loop",
+      "override": false,
+      "length": 1.6,
+      "snapping": 24,
+      "selected": false,
+      "anim_time_update": "",
+      "blend_weight": "",
+      "start_delay": "",
+      "loop_delay": "",
+      "animators": {
+        "e87403dd-8628-4c40-be72-3ce5c1411110": {
+          "name": "torso",
+          "type": "bone",
+          "keyframes": [
+            {
+              "channel": "position",
+              "data_points": [
+                {
+                  "x": "0",
+                  "y": "0",
+                  "z": "0"
+                }
+              ],
+              "uuid": "0896b67c-91f3-4f58-8f80-cd1342540e9a",
+              "time": 0.0,
+              "color": -1,
+              "interpolation": "catmullrom"
+            },
+            {
+              "channel": "position",
+              "data_points": [
+                {
+                  "x": "0",
+                  "y": "0.35",
+                  "z": "0"
+                }
+              ],
+              "uuid": "8c950d7f-e07e-45b8-83b2-aaca44e4ed78",
+              "time": 0.8,
+              "color": -1,
+              "interpolation": "catmullrom"
+            },
+            {
+              "channel": "position",
+              "data_points": [
+                {
+                  "x": "0",
+                  "y": "0",
+                  "z": "0"
+                }
+              ],
+              "uuid": "7b9d2769-c9da-44a2-90df-63338d4d1953",
+              "time": 1.6,
+              "color": -1,
+              "interpolation": "catmullrom"
+            }
+          ]
+        },
+        "e5f453e8-c1a7-4216-9525-c859d8e89bd8": {
+          "name": "water_ripples",
+          "type": "bone",
+          "keyframes": [
+            {
+              "channel": "rotation",
+              "data_points": [
+                {
+                  "x": "0",
+                  "y": "0",
+                  "z": "0"
+                }
+              ],
+              "uuid": "d39099f5-cd40-4eee-bbe5-b5b6d012fc6d",
+              "time": 0.0,
+              "color": -1,
+              "interpolation": "catmullrom"
+            },
+            {
+              "channel": "rotation",
+              "data_points": [
+                {
+                  "x": "0",
+                  "y": "180",
+                  "z": "0"
+                }
+              ],
+              "uuid": "91dd1618-bbee-4373-9a76-8c168ee83678",
+              "time": 0.8,
+              "color": -1,
+              "interpolation": "catmullrom"
+            },
+            {
+              "channel": "rotation",
+              "data_points": [
+                {
+                  "x": "0",
+                  "y": "360",
+                  "z": "0"
+                }
+              ],
+              "uuid": "3f66311a-73e7-40fa-bc0a-e6d9cfd31746",
+              "time": 1.6,
+              "color": -1,
+              "interpolation": "catmullrom"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "uuid": "9be6a4bd-53de-490d-98f5-fe1609d26ab1",
+      "name": "anim_dodge_splash",
+      "loop": "once",
+      "override": false,
+      "length": 0.5,
+      "snapping": 24,
+      "selected": false,
+      "anim_time_update": "",
+      "blend_weight": "",
+      "start_delay": "",
+      "loop_delay": "",
+      "animators": {
+        "58fa5c57-183b-4b24-b6a7-b64ff252d201": {
+          "name": "root",
+          "type": "bone",
+          "keyframes": [
+            {
+              "channel": "scale",
+              "data_points": [
+                {
+                  "x": "1",
+                  "y": "1",
+                  "z": "1"
+                }
+              ],
+              "uuid": "50adf030-8574-4558-a057-e903f73696fa",
+              "time": 0.0,
+              "color": -1,
+              "interpolation": "catmullrom"
+            },
+            {
+              "channel": "scale",
+              "data_points": [
+                {
+                  "x": "1.3",
+                  "y": "0.72",
+                  "z": "1.3"
+                }
+              ],
+              "uuid": "e4d97184-590a-40f6-bdeb-0441aee2360e",
+              "time": 0.2,
+              "color": -1,
+              "interpolation": "catmullrom"
+            },
+            {
+              "channel": "scale",
+              "data_points": [
+                {
+                  "x": "1",
+                  "y": "1",
+                  "z": "1"
+                }
+              ],
+              "uuid": "9342db83-aada-4cc4-8f00-62329f251f8e",
+              "time": 0.5,
+              "color": -1,
+              "interpolation": "catmullrom"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

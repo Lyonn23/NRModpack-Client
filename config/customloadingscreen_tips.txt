@@ -1,0 +1,23 @@
+Usa /clan info en cualquier momento para consultar tu linaje, pasivas y buffs activos.
+Los miembros del Clan Uzumaki dominan las Cadenas de Diamantina y fortalecen sus Clones de Sombra.
+El Clan Hatake empuna el Colmillo Blanco, un arma legendaria capaz de infligir paralisis Raiton.
+Si perteneces al Clan Fuma, derrotar a otros jugadores en PvP te permite saquear sus armas de Bloodline.
+El Clan Hozuki puede licuarse en agua para anular ataques fisicos, pero es vulnerable al rayo.
+El Dojutsu ocular del Rinne-Sharingan puede reflejar tecnicas magicas y proyectiles enemigos.
+El Linaje Kazekage invoca un Escudo de Arena automatico que absorbe dano, pero se debilita en lluvia.
+Los miembros del Clan Sarutobi tienen afinidad innata con los 5 elementos basicos y el Rey Mono Enma.
+El Clan Uchiha desata un 40% mas de dano con tecnicas Katon y un alto indice de golpes criticos.
+Presiona la tecla C para acceder al menu de Armaduras Cosmeticas sin perder tus estadisticas de combate.
+El Clan Senju regenera vida de forma acelerada y posee afinidad absoluta con el Elemento Madera (Mokuton).
+El Clan Lee / Maito sacrifica el moldeo de Ninjutsu a cambio de un hiper-dano de Taijutsu con las 8 Puertas.
+El Elemento Hielo (Hyoton) del Clan Yuki congela el movimiento de los rivales en cada impacto.
+El Linaje del Tsuchikage puede volar temporalmente y desintegrar materia con el Elemento Polvo (Jinton).
+Las tecnicas del Clan Nara causan 25% mas de dano cuando combates en la oscuridad o bajo techo.
+El Clan Akimichi gana Regeneracion y Absorcion al alimentarse para sostener su enorme masa corporal.
+El Clan Chinoike despierta el Ketsuryugan, manipulando la sangre para provocar sangrado continuo en el rival.
+El Linaje Jogan detecta la presencia de enemigos cercanos con un brillo dimensional automatico.
+Si tu chakra se agota durante el combate, descansa o medita lejos del alcance de tus oponentes.
+El Clan Hoshigaki puede respirar bajo el agua indefinidamente y roba chakra en combate cuerpo a cuerpo.
+Las tecnicas de Elemento Explosion (Bakuton) no te causan dano a ti mismo, pero el rayo puede inhabilitarlas.
+El Linaje de Konan puede planear en caida libre y esquivar ataques dispersando su cuerpo en papel.
+Entrena diariamente tus tecnicas para aumentar tu Maestria Ninja y desbloquear jutsus avanzados.

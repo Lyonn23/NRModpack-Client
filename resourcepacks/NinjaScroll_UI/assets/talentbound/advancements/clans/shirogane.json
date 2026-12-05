@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "talentbound:crest_shirogane"
+    },
+    "title": {
+      "text": "Clan Shirogane"
+    },
+    "description": {
+      "text": "Sunagakure | Control de Marionetas / Hilos de Chakra"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "talentbound:bienvenido_shinobi",
+  "criteria": {
+    "obtenido": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

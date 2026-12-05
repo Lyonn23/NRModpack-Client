@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "talentbound:crest_tsuchikage"
+    },
+    "title": {
+      "text": "Linaje del Tsuchikage"
+    },
+    "description": {
+      "text": "Iwagakure | Desintegración Atómica / Vuelo Táctico"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "talentbound:bienvenido_shinobi",
+  "criteria": {
+    "obtenido": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

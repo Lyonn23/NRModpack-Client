@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "talentbound:crest_rinne_sharingan"
+    },
+    "title": {
+      "text": "Linaje Rinne-Sharingan"
+    },
+    "description": {
+      "text": "Herencia del Juubi / Kaguya | Control Espacio-Tiempo / Genjutsu Supremo"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "talentbound:bienvenido_shinobi",
+  "criteria": {
+    "obtenido": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "talentbound:crest_bastard_eye"
+    },
+    "title": {
+      "text": "Bastard Eye Clan"
+    },
+    "description": {
+      "text": "Linaje Ocular Menor | Percepción / Contraataque Ligero"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "talentbound:bienvenido_shinobi",
+  "criteria": {
+    "obtenido": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}
