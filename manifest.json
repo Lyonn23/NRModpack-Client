@@ -1,6 +1,6 @@
 {
   "manifestVersion": 1,
-  "updatedAt": "2026-12-05T04:40:53.863Z",
+  "updatedAt": "2026-12-05T04:54:51.211Z",
   "links": {
     "website": "https://ninjasrise.com",
     "discord": "https://discord.com/invite/btfUdFeqmn",
@@ -8,11 +8,11 @@
   },
   "news": [
     {
-      "id": "release-1.0.4",
-      "title": "Ninja's Rise v1.0.4",
+      "id": "release-1.0.5",
+      "title": "Ninja's Rise v1.0.5",
       "date": "dic 2026",
       "tag": "Actualización",
-      "summary": "Modpack sincronizado con 550 archivos listos para jugar en Forge 1.12.2."
+      "summary": "Modpack sincronizado con 599 archivos listos para jugar en Forge 1.12.2."
     }
   ],
   "profiles": [
@@ -21,11 +21,11 @@
       "name": "Ninja's Rise",
       "subtitle": "Modpack Oficial · Forge 1.12.2",
       "description": "Modpack oficial del servidor Ninja's Rise (Forge 1.12.2 + CatServer). Los mods se actualizan automáticamente al iniciar.",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "minecraftVersion": "1.12.2",
       "loader": {
         "type": "forge",
-        "version": "14.23.5.2860"
+        "version": "14.23.5.2864"
       },
       "javaVersion": 8,
       "recommendedRamMb": 4096,
@@ -41,7 +41,9 @@
         "Java 8"
       ],
       "managedDirs": [
-        "mods"
+        "mods",
+        "fancymenu_data",
+        "fancymenu_setups"
       ],
       "files": [
         {
@@ -710,13 +712,6 @@
           "required": true
         },
         {
-          "path": "config/betterfps.json.bak-20260918",
-          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/config/betterfps.json.bak-20260918",
-          "sha256": "d57a15fc108f2ebc7b2f7f456b5b2e88aad6eecc578fc7f461875823764ca69e",
-          "size": 172,
-          "required": true
-        },
-        {
           "path": "config/betterhud.cfg",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/config/betterhud.cfg",
           "sha256": "6b06185278fca77bd3ea50a9dbf79e7f36b0bb23f4228f997d6152dbbcc8e816",
@@ -833,13 +828,6 @@
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/config/customloadingscreen/ninjarise.json",
           "sha256": "0a51884bf108d683a59050a66a4c9cccd8bc5e02dce0cb19413eb201965cb25e",
           "size": 10276,
-          "required": true
-        },
-        {
-          "path": "config/customloadingscreen/ninjarise.json.badpos",
-          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/config/customloadingscreen/ninjarise.json.badpos",
-          "sha256": "45373672bcb8b0c1bd5c1e873bfce5cc06b122f4ab73caf4cd1b93faefac7f82",
-          "size": 9382,
           "required": true
         },
         {
@@ -999,20 +987,6 @@
         {
           "path": "config/dynamicdojutsu/Custom_Dojutsu.json",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/config/dynamicdojutsu/Custom_Dojutsu.json",
-          "sha256": "2649189b22e675e692312863fb3761b416737a3d0a7201b1bad6d9d0884acf68",
-          "size": 1697,
-          "required": true
-        },
-        {
-          "path": "config/dynamicdojutsu/Custom_Dojutsu.json.bak-kamui",
-          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/config/dynamicdojutsu/Custom_Dojutsu.json.bak-kamui",
-          "sha256": "bcf6e63c179c54546928caa4b67fd1f3c43e740a1e291ceda68b4a2135452b12",
-          "size": 1731,
-          "required": true
-        },
-        {
-          "path": "config/dynamicdojutsu/Custom_Dojutsu.json.bak-planB",
-          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/config/dynamicdojutsu/Custom_Dojutsu.json.bak-planB",
           "sha256": "2649189b22e675e692312863fb3761b416737a3d0a7201b1bad6d9d0884acf68",
           "size": 1697,
           "required": true
@@ -1641,13 +1615,6 @@
           "required": true
         },
         {
-          "path": "config/fpsreducer/player-f5feadf13e198118e1c1ed3722cebf6d.cfg",
-          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/config/fpsreducer/player-f5feadf13e198118e1c1ed3722cebf6d.cfg",
-          "sha256": "a275fffb1f3a4629cef9f4ab356d00e015f7ab8cdf876d896cf37d3e4c62e581",
-          "size": 2496,
-          "required": true
-        },
-        {
           "path": "config/getittogetherdrops.cfg",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/config/getittogetherdrops.cfg",
           "sha256": "5602f2e977d983765d01cde016b82069f3cc90b50ca2e86ea1dcff9f0e868c7c",
@@ -2142,6 +2109,370 @@
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/config/waila/waila.cfg",
           "sha256": "9406aedfe5f53d782bb9c2539c764b37865ae6537815c27c28e212d422175567",
           "size": 3418,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/01_inventario_jugador.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/01_inventario_jugador.png",
+          "sha256": "55723da093626e5250d9c8ab521346b4e39d4873a203dfb61262ee7cf0397f7f",
+          "size": 10603,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/02_standardbg_facciones_misiones.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/02_standardbg_facciones_misiones.png",
+          "sha256": "5b442d92bfcba220c96086c5ff0994d863f0b634f0bd861e4f5121143b9104c6",
+          "size": 1930,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/04_armadura_cosmetica.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/04_armadura_cosmetica.png",
+          "sha256": "a84a2171c0d13b7fea55b803a9127f436297687fc8c729016d378f3f5df5c45a",
+          "size": 2901,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/05_banco_shinobi.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/05_banco_shinobi.png",
+          "sha256": "d2bd1cca657bcc6a7afcb8d2ead875baf4885b0259a6531106581eb2768f574d",
+          "size": 2361,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/06_comercio_trader.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/06_comercio_trader.png",
+          "sha256": "15d6a063a2c40855abb04ac3010d92f00a89f0eca889b74a79cd7f42952aa0a7",
+          "size": 2366,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/07_mesa_carpinteria.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/07_mesa_carpinteria.png",
+          "sha256": "ea786c3bd099b1b77e8c91b414c0d13141009f17e8f5cf9a03dd28c473fa61e9",
+          "size": 2196,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/08_orochimaru_cultivate.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/08_orochimaru_cultivate.png",
+          "sha256": "cee57e2bb191a8a24fb65faf496511ee00fb29103764c4a55f88e3f8cbbd7da1",
+          "size": 2744,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/09_crafting_table.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/09_crafting_table.png",
+          "sha256": "2d3713caac3736206fe79a53219f2ed68cbe1c09ac73f865479e38b92c16f456",
+          "size": 2863,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/10_cofre_shinobi.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/10_cofre_shinobi.png",
+          "sha256": "6813033880b18c734e876d2366fb08d495d74d702e3402e1f228761d6093ad43",
+          "size": 2146,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/11_horno_katon.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/11_horno_katon.png",
+          "sha256": "47cb549b4bc23f944e01e4db070dd088ebaf0bf6f55129dcf739c09079dfdb68",
+          "size": 2460,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/12_shinobi_profile_modal.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/12_shinobi_profile_modal.png",
+          "sha256": "fca1467e31c50008e8102f73c67f7146a9b028ebe09e33d55aea03ab7777dfd2",
+          "size": 4539,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/13_dynamic_medical_scroll.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/13_dynamic_medical_scroll.png",
+          "sha256": "a2009efc983da10118234756df6e4685ef52b264c13b434e8e73e728885b5baf",
+          "size": 2928,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/14_shinobi_logros.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/14_shinobi_logros.png",
+          "sha256": "3fa1b2fc56ae1863015fd143cc1a538f617479f415dfaf67d3959ce0afb9d366",
+          "size": 3701,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/WIND_-_Naruto_Ending_OST_Anime_Song_Cover_Akeboshi_No_Copyright_Lyrics.wav",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/WIND_-_Naruto_Ending_OST_Anime_Song_Cover_Akeboshi_No_Copyright_Lyrics.wav",
+          "sha256": "876a63722e42d82d3066a1d7f0d28345a2f0cc473a2ef4d863b0c77ce5332413",
+          "size": 42203926,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/bg1.jpg",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/bg1.jpg",
+          "sha256": "28eca1abbd1e6a1d0330ac291a5fa75eab4a2ac591f30ca1f5ed56137e136823",
+          "size": 777399,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/bg2.jpg",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/bg2.jpg",
+          "sha256": "855999f563d3c256946adc09bffbe67bf50efc588f42d21ac319c74e1b3b7c90",
+          "size": 89200,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/bg3.jpg",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/bg3.jpg",
+          "sha256": "fd0f8d05647be17b13bbdc300965d9bf066abddbff1ffc53fa625ee59fede922",
+          "size": 95870,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/bg4.jpg",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/bg4.jpg",
+          "sha256": "e914f5dec5038217b2474fc79fbc687b817eae7d758fabb5a0262c586e1a8b7e",
+          "size": 39746,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/bg5.jpg",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/bg5.jpg",
+          "sha256": "1aa737cd0f6e9784b0b07a9e5c134d1cb3379ab0cdf2b7ef02db7aeb8550eb0a",
+          "size": 101847,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/bg6.jpg",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/bg6.jpg",
+          "sha256": "cc0c0298ad6bb04e31e7f839fd8cbe0319f66f3a894097a11807b980ec00d976",
+          "size": 643395,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/bj1.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/bj1.png",
+          "sha256": "2c8ca40bda0fcef16f88b6a98f82fb4dde0bd4fcb223c0737255d3be87924a32",
+          "size": 8924,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/dc1.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/dc1.png",
+          "sha256": "7dd4c5e0a30fb0cc1b1f87c817959d7a786846d2b859e700d420d43169224baa",
+          "size": 7373,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/dc2.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/dc2.png",
+          "sha256": "6ea052aa89b47147daaf48ec64cd368a7785abb8d242ff189e1d580d40dab2f6",
+          "size": 7023,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/default_scale_set.fm",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/default_scale_set.fm",
+          "sha256": "29980ab53d70e1d327898093c3c528db012a63e46ed1556ded725ee3eef88c37",
+          "size": 37,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/disc.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/disc.png",
+          "sha256": "22062bc2186096accef7f9b219eef864443c9c72e47fa32ea84e7e475eee170a",
+          "size": 8887,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/formato_ui_scroll.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/formato_ui_scroll.png",
+          "sha256": "ebbeb95acfe32e9700252836a2e868dcd5ea78ec7313980c65ea70873be2fa1e",
+          "size": 5522,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/iconos/dis1.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/iconos/dis1.png",
+          "sha256": "f087030c36875c9f4e401100c8d9532a4d3b844794730ac385f2d05c5542cd7d",
+          "size": 8331,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/iconos/dis2.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/iconos/dis2.png",
+          "sha256": "e56bf727275e8c680a733ea7eca1e94d037b56e70d2c7966fbd031b63ee37b31",
+          "size": 10555,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/iconos/shop1.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/iconos/shop1.png",
+          "sha256": "f5261e02ccf913fdd7350fbe65b6bb08966df3b9b028a0fffa71699160f68ea5",
+          "size": 13642,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/iconos/shop2.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/iconos/shop2.png",
+          "sha256": "edc8f5f020f38f1f800a7122adbe1f2857f91617d5791240f49c2983a3777c6e",
+          "size": 14777,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/iconos/web1.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/iconos/web1.png",
+          "sha256": "6556c8c702aedfa00b770c6ce743d0bcbd4b03c6d39f4bc9bf956160a9665c9e",
+          "size": 25696,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/iconos/web2.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/iconos/web2.png",
+          "sha256": "843a0219d94a373b6823bf2000ef40f391042f3d5164046a1b6f2b77ebbbaed3",
+          "size": 26432,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/jf1.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/jf1.png",
+          "sha256": "394873bf185da24b7e3c4c85868e934384248f362b348dc21f92e1ff24c2714f",
+          "size": 9395,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/last_world.fmdata",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/last_world.fmdata",
+          "sha256": "9ac60cbe5b4a5597cf1717dd59845031057ebda3aacb0a656d42a650fd6c59cb",
+          "size": 81,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/lg2.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/lg2.png",
+          "sha256": "e3078605f760e109fac6774a107340c65a1b6ae11ef2bd01ec29fecaa8a01c32",
+          "size": 140357,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/lg4.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/lg4.png",
+          "sha256": "acf2b29a9f60f2501a12037325c0816b8e0a7878bf37d0855ced1264015b1229",
+          "size": 92416,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/marco.jpg",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/marco.jpg",
+          "sha256": "d8fc3df068cdf412a4c88550b91992ceda2004506822f5ef917390501709bca2",
+          "size": 34010,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/minecraft_title.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/minecraft_title.png",
+          "sha256": "486c91942322f7f85e762cd33184a3980ec2d78b45ee1d40a578bad711e41803",
+          "size": 29613,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/narutobgs.jpg",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/narutobgs.jpg",
+          "sha256": "3bfa71340e08ec1122a775dda2420e605e6b88f87d91c640eb2dbbe7fee00973",
+          "size": 746924,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/ninja_scroll_inventory.bbmodel",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/ninja_scroll_inventory.bbmodel",
+          "sha256": "760513b1a56b9b115202263a8b306c6414845c13684472ace03b79736800c7c7",
+          "size": 10995,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/ninja_scroll_inventory.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/ninja_scroll_inventory.png",
+          "sha256": "ebbeb95acfe32e9700252836a2e868dcd5ea78ec7313980c65ea70873be2fa1e",
+          "size": 5522,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/ninja_scroll_profile.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/ninja_scroll_profile.png",
+          "sha256": "ef3008857da1e896aed4cb661bc1c1d83d7bdfccc44e37ebc74568fe278bc936",
+          "size": 16724,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/nr1.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/nr1.png",
+          "sha256": "070c976fa30062da34b873b4244ab63a00c13b855c0d001769322f4a6e68e47b",
+          "size": 99806,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/nr12.jpg",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/nr12.jpg",
+          "sha256": "e41d3ace47a2e1c0c29cec478b765bd3eaadc1f6656c0b47f0cf651c252de8c8",
+          "size": 39278,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/of1.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/of1.png",
+          "sha256": "aa6977ddee46f0495dac6de4288c1956e79415376e6c20842ffb10fa81cab734",
+          "size": 8704,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/op1.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/op1.png",
+          "sha256": "01707a5b3ce6634f35b66419d99af0c061a4d3cf0bbb06d5509f7f4c119ec121",
+          "size": 10515,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/profile_modal_bg.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/profile_modal_bg.png",
+          "sha256": "f70928d80e38c328508edfd424037939a3729595152b5941029507babe16bff1",
+          "size": 168702,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/sa1.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/sa1.png",
+          "sha256": "13ea099d08f534833fff3eacacd87a3bbed570b6133342a93c1c821ea45c6b60",
+          "size": 9139,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/sf1.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/sf1.png",
+          "sha256": "a9d4a4ac43b03d48920f593d539f88a48dd777caab327a4cef99bd67ae289e4a",
+          "size": 9734,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/shinobi_profile_gui.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/shinobi_profile_gui.png",
+          "sha256": "3e56ce25940cdf2024958e1a628aba905bcefa727cb73a4d726ff13d126124f5",
+          "size": 11910,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/tienda.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/tienda.png",
+          "sha256": "a9685a142f326d6e79d3426be3eeba0ff42de91c8a1e404049455dc08cfa529e",
+          "size": 9325,
+          "required": true
+        },
+        {
+          "path": "fancymenu_data/web.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/web.png",
+          "sha256": "e05d9902c6db6b040777df062694c306d0d9649a7f1147b15458bd0f135ab839",
+          "size": 10696,
           "required": true
         },
         {
@@ -3893,6 +4224,22 @@
           "sha256": "824504bc937f9570277c0a809f5059ae4a5fe70c413cf4459b6ccff4dfed7ebe",
           "size": 251371,
           "required": true
+        },
+        {
+          "path": "options.txt",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/options.txt",
+          "sha256": "9942106017ff389e8ad7d32c5deba13bce08198a94d823ce95d446b957da1ff8",
+          "size": 5925,
+          "required": false,
+          "onlyIfMissing": true
+        },
+        {
+          "path": "servers.dat",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/servers.dat",
+          "sha256": "5c0be1672110883c3f3132b8b3ba11c42fb011e490b9ae9ef6f5ba31ff13f4f2",
+          "size": 188,
+          "required": false,
+          "onlyIfMissing": true
         }
       ],
       "status": "development"
