@@ -1,6 +1,6 @@
 {
   "manifestVersion": 1,
-  "updatedAt": "2026-12-06T16:40:34.012Z",
+  "updatedAt": "2026-12-06T17:21:22.841Z",
   "links": {
     "website": "https://ninjasrise.com",
     "discord": "https://discord.com/invite/btfUdFeqmn",
@@ -8,11 +8,11 @@
   },
   "news": [
     {
-      "id": "release-1.0.10",
-      "title": "Ninja's Rise v1.0.10",
+      "id": "release-1.0.11",
+      "title": "Ninja's Rise v1.0.11",
       "date": "dic 2026",
       "tag": "Actualización",
-      "summary": "Modpack sincronizado con 618 archivos listos para jugar en Forge 1.12.2."
+      "summary": "Modpack sincronizado con 631 archivos listos para jugar en Forge 1.12.2."
     }
   ],
   "profiles": [
@@ -21,7 +21,7 @@
       "name": "Ninja's Rise",
       "subtitle": "Modpack Oficial · Forge 1.12.2",
       "description": "Modpack oficial del servidor Ninja's Rise (Forge 1.12.2 + CatServer). Los mods se actualizan automáticamente al iniciar.",
-      "version": "1.0.10",
+      "version": "1.0.11",
       "minecraftVersion": "1.12.2",
       "loader": {
         "type": "forge",
@@ -3449,6 +3449,27 @@
           "required": true
         },
         {
+          "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/models/item/hatake_fang.json",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/models/item/hatake_fang.json",
+          "sha256": "52d111aecaa512c638fdcab15e16b7bcb258057a4d068b46d5a9700ee80091c7",
+          "size": 99,
+          "required": true
+        },
+        {
+          "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/models/item/hatake_white_fang.json",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/models/item/hatake_white_fang.json",
+          "sha256": "a6e646d735962362403202fcf461c4d4e81aac9bf333288e9d3b3845f5b662f9",
+          "size": 104,
+          "required": true
+        },
+        {
+          "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/models/item/hiruko_chimera.json",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/models/item/hiruko_chimera.json",
+          "sha256": "0b2e06b0914f1fb99e54f6fa247d7cd2e33247d78cf5a338d632d9d567986e0b",
+          "size": 102,
+          "required": true
+        },
+        {
           "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/models/item/hoshigaki_samehada.json",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/models/item/hoshigaki_samehada.json",
           "sha256": "4837660f3454065632a8d8859ba7e441976fb1b2de477bc98499cfd2a39a0b1d",
@@ -3467,6 +3488,13 @@
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/models/item/hozuki_suika.json",
           "sha256": "57a66cd048434179f2a23bd23f07276b46fe18950f9a60ebfcd1f1fdf9795b54",
           "size": 101,
+          "required": true
+        },
+        {
+          "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/models/item/iburi_smoke.json",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/models/item/iburi_smoke.json",
+          "sha256": "5e3f03a31b07396e917ad63cc9b2221d7aa3b823aa0765fa87339f99eb2ace12",
+          "size": 99,
           "required": true
         },
         {
@@ -3495,6 +3523,13 @@
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/models/item/kurama_genjutsu.json",
           "sha256": "776694c11e6706ab642f245c42a39893ec367266af1dd33812afaf5d160b2fbf",
           "size": 104,
+          "required": true
+        },
+        {
+          "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/models/item/namikaze_hiraishin.json",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/models/item/namikaze_hiraishin.json",
+          "sha256": "f10646773d3acecfb06862b6bf0dec1f695de44654b6565d91b5fe3fd204ca1e",
+          "size": 106,
           "required": true
         },
         {
@@ -3579,6 +3614,27 @@
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/gatsuga_vortex.png",
           "sha256": "c1c58d98cd0c40fed10906428de79c80f643f2605f725dd2eed1f2734a060bc7",
           "size": 1024,
+          "required": true
+        },
+        {
+          "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hatake_white_fang.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hatake_white_fang.png",
+          "sha256": "3a7987728f82809a31f3732bdba95d8ea9697466ce8cc215d81ecf4e7a1f55a9",
+          "size": 452,
+          "required": true
+        },
+        {
+          "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hiruko_bandages.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hiruko_bandages.png",
+          "sha256": "e7bb3661dcdb845f11af25b932bfed02300a104ebd96bb26f78b0a4702e4facb",
+          "size": 975,
+          "required": true
+        },
+        {
+          "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hiruko_chimera_aura.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hiruko_chimera_aura.png",
+          "sha256": "6e2b0d0253cc68a6f2a0208bcb1100adde510eac3ee4fa93bc393edeb01622f8",
+          "size": 506,
           "required": true
         },
         {
@@ -4219,6 +4275,27 @@
           "required": true
         },
         {
+          "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/textures/items/hatake_fang.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/textures/items/hatake_fang.png",
+          "sha256": "58cac73337920adc95532384b303fcb5a0140e87e5b91dc587bfa2f24cdbe449",
+          "size": 424,
+          "required": true
+        },
+        {
+          "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/textures/items/hatake_white_fang.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/textures/items/hatake_white_fang.png",
+          "sha256": "2e9fdbb5aea924ebcddc26b942b7019fa144705de09d0ad4b6e160cee903819e",
+          "size": 303,
+          "required": true
+        },
+        {
+          "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/textures/items/hiruko_chimera.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/textures/items/hiruko_chimera.png",
+          "sha256": "f6d899d3cfd2b631b276d7a2df31c57ed4475c91e96b27f7093f2d03964a9a40",
+          "size": 422,
+          "required": true
+        },
+        {
           "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/textures/items/hoshigaki_suiton.png",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/textures/items/hoshigaki_suiton.png",
           "sha256": "0d495fde10eeb6610cb8f216aef638a4219a190070f8c64c3885e5abbe7fc3f4",
@@ -4230,6 +4307,13 @@
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/textures/items/hozuki_suika.png",
           "sha256": "377537358e8397c8bd53ed9a84381e3481b138ca686ee17550def532982330ab",
           "size": 313,
+          "required": true
+        },
+        {
+          "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/textures/items/iburi_smoke.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/textures/items/iburi_smoke.png",
+          "sha256": "ddfcf3e11b8842e2bf952534b4f35e6843938215477fed8ceb6d73532d2ea0fe",
+          "size": 367,
           "required": true
         },
         {
@@ -4258,6 +4342,13 @@
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/textures/items/kurama_genjutsu.png",
           "sha256": "b54d1888a343e2681978cebc4febd1e17fa98e615f92204f23db9544aa31a7d8",
           "size": 421,
+          "required": true
+        },
+        {
+          "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/textures/items/namikaze_hiraishin.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/textures/items/namikaze_hiraishin.png",
+          "sha256": "ccec981a42fd86b73483ce5c883d7624ddb195eb8e85d2b58b9454b68301940b",
+          "size": 438,
           "required": true
         },
         {
