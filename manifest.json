@@ -1,6 +1,6 @@
 {
   "manifestVersion": 1,
-  "updatedAt": "2026-12-06T17:29:39.427Z",
+  "updatedAt": "2026-12-06T17:34:54.051Z",
   "links": {
     "website": "https://ninjasrise.com",
     "discord": "https://discord.com/invite/btfUdFeqmn",
@@ -8,8 +8,8 @@
   },
   "news": [
     {
-      "id": "release-1.0.13",
-      "title": "Ninja's Rise v1.0.13",
+      "id": "release-1.0.14",
+      "title": "Ninja's Rise v1.0.14",
       "date": "dic 2026",
       "tag": "Actualización",
       "summary": "Modpack sincronizado con 631 archivos listos para jugar en Forge 1.12.2."
@@ -21,7 +21,7 @@
       "name": "Ninja's Rise",
       "subtitle": "Modpack Oficial · Forge 1.12.2",
       "description": "Modpack oficial del servidor Ninja's Rise (Forge 1.12.2 + CatServer). Los mods se actualizan automáticamente al iniciar.",
-      "version": "1.0.13",
+      "version": "1.0.14",
       "minecraftVersion": "1.12.2",
       "loader": {
         "type": "forge",
@@ -3073,29 +3073,29 @@
         {
           "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/lang/en_us.lang",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/lang/en_us.lang",
-          "sha256": "5aa58f20971dd100af4b863ff2cd4b29651376a29c7f51d45cd31986545ebc1f",
-          "size": 7102,
+          "sha256": "bb1c9236e58dd33708cd645b4c9cdd092adc9f10f5195bdd33dc10b62ef44c44",
+          "size": 7170,
           "required": true
         },
         {
           "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/lang/es_ar.lang",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/lang/es_ar.lang",
-          "sha256": "a7e20be0967f9e30d91892695a5cf8a09ee5fec439a30ed654658e202aa8d73f",
-          "size": 2789,
+          "sha256": "5a6419468f7de9c2e1358a1340c123520dbf1f1257758c9c3ccb8d461854ee9e",
+          "size": 2857,
           "required": true
         },
         {
           "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/lang/es_es.lang",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/lang/es_es.lang",
-          "sha256": "7f3f4aed685ebaf17e37a802dcde3a79bbd8a91e1b8f17538c3f71e2da1a2aa2",
-          "size": 7364,
+          "sha256": "0e87da6851c8fd1cff8e5ec3299daeb2b4d526c2683092096205ccfc322dc8a6",
+          "size": 7432,
           "required": true
         },
         {
           "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/lang/es_mx.lang",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/lang/es_mx.lang",
-          "sha256": "d8e42b0a892cea4a0ffa039fede4e25462498707d4b3a91d7e7075235de6dd26",
-          "size": 4087,
+          "sha256": "b189ada892a08a0014e3d302340ebf9ef2eb4f803b636ee44271e8526cf2774f",
+          "size": 4155,
           "required": true
         },
         {
