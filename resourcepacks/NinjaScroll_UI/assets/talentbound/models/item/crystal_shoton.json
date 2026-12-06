@@ -1,6 +1,6 @@
 {
   "parent": "item/generated",
   "textures": {
-    "layer0": "talentbound:items/crest_crystal"
+    "layer0": "talentbound:items/crystal_shoton"
   }
 }

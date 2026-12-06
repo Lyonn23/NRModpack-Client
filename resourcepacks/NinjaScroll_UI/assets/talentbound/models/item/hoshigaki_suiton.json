@@ -1,6 +1,6 @@
 {
   "parent": "item/generated",
   "textures": {
-    "layer0": "talentbound:items/crest_hoshigaki"
+    "layer0": "talentbound:items/hoshigaki_suiton"
   }
 }
