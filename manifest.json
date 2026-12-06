@@ -1,6 +1,6 @@
 {
   "manifestVersion": 1,
-  "updatedAt": "2026-12-06T17:34:54.051Z",
+  "updatedAt": "2026-12-06T17:40:50.380Z",
   "links": {
     "website": "https://ninjasrise.com",
     "discord": "https://discord.com/invite/btfUdFeqmn",
@@ -8,8 +8,8 @@
   },
   "news": [
     {
-      "id": "release-1.0.14",
-      "title": "Ninja's Rise v1.0.14",
+      "id": "release-1.0.16",
+      "title": "Ninja's Rise v1.0.16",
       "date": "dic 2026",
       "tag": "Actualización",
       "summary": "Modpack sincronizado con 631 archivos listos para jugar en Forge 1.12.2."
@@ -21,7 +21,7 @@
       "name": "Ninja's Rise",
       "subtitle": "Modpack Oficial · Forge 1.12.2",
       "description": "Modpack oficial del servidor Ninja's Rise (Forge 1.12.2 + CatServer). Los mods se actualizan automáticamente al iniciar.",
-      "version": "1.0.14",
+      "version": "1.0.16",
       "minecraftVersion": "1.12.2",
       "loader": {
         "type": "forge",
@@ -532,8 +532,8 @@
         {
           "path": "mods/talentbound-1.36.jar",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/mods/talentbound-1.36.jar",
-          "sha256": "60687ad9d1712064d1fa7dbc8b0870b43ebc0f29bf39a18fa41d6bacbb22ed88",
-          "size": 2557517,
+          "sha256": "d1ceab20125eb4945301d0a7a1bdfe2ebc1934ddb120937d52fa62f43d98a70d",
+          "size": 2561779,
           "required": true
         },
         {
@@ -3619,8 +3619,8 @@
         {
           "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hatake_white_fang.png",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hatake_white_fang.png",
-          "sha256": "3a7987728f82809a31f3732bdba95d8ea9697466ce8cc215d81ecf4e7a1f55a9",
-          "size": 452,
+          "sha256": "9e992e7f6c7518d062249a9a5ccb1c5f1d820022ba594463c3022de14d31b4c5",
+          "size": 514,
           "required": true
         },
         {
@@ -4284,8 +4284,8 @@
         {
           "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/textures/items/hatake_white_fang.png",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/textures/items/hatake_white_fang.png",
-          "sha256": "2e9fdbb5aea924ebcddc26b942b7019fa144705de09d0ad4b6e160cee903819e",
-          "size": 303,
+          "sha256": "f4460902588e610d997bc608629ce6f325c7986ee098a57bf34ab1037f9adbce",
+          "size": 270,
           "required": true
         },
         {
