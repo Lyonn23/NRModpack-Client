@@ -89,3 +89,27 @@ entity.talentbound.hozuki_water_shot.name=Disparo de Agua Hōzuki
 entity.talentbound.hozuki_water_golem.name=Golem Gigante de Agua Hōzuki
 
 item.talentbound.crystal_lance_weapon.name=Lanza de Cristal (Shōton)
+
+# Lote 4: Namikaze, Hatake, Iburi, Hiruko
+item.talentbound.namikaze_hiraishin.name=Linaje Namikaze (Hiraishin)
+item.talentbound.hatake_fang.name=Linaje Hatake (Colmillo Blanco)
+item.talentbound.hatake_white_fang.name=Sable de Chakra Blanco (Hatake)
+item.talentbound.iburi_smoke.name=Linaje Iburi (Humo)
+item.talentbound.hiruko_chimera.name=Linaje Hiruko (Meiton / Quimera)
+entity.namikaze_kunai_mark.name=Kunai Hiraishin (Marca)
+entity.namikaze_flash_step.name=Hiraishin: Salto Relampago
+entity.namikaze_guiding_barrier.name=Hiraishin: Barrera de Guia
+entity.namikaze_kunai_rain.name=Hiraishin: Lluvia de Sellos (Rasen Senko)
+entity.namikaze_continuous_flash.name=Hiraishin: Destello Continuo Nivel 2
+entity.hatake_white_slash.name=Tajo de Chakra Blanco
+entity.hatake_lightning_hound.name=Raiton: Sabueso Relampago
+entity.hatake_headhunter.name=Doton: Shinju Zanshu (Aparicion Subterranea)
+entity.hatake_hound_pack.name=Doton: Emboscada de los Sabuesos
+entity.hatake_white_fang_legacy.name=Legado del Colmillo Blanco (20s)
+entity.iburi_blinding_smoke.name=Nube de Humo Cegadora
+entity.iburi_suffocation.name=Asfixia Gaseosa
+entity.iburi_smoke_storm.name=Torbellino Fantasma de Humo
+entity.hiruko_inhaling_maw.name=Meiton: Fauces Inhaladoras
+entity.hiruko_judgment.name=Meiton: Juicio
+entity.hiruko_bandages.name=Vendajes de Sellado de Hiruko
+entity.hiruko_chimera_mode.name=Tecnica Quimera: Asimilacion (30s)
