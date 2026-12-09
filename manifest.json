@@ -1,6 +1,6 @@
 {
   "manifestVersion": 1,
-  "updatedAt": "2026-12-06T18:18:50.447Z",
+  "updatedAt": "2026-12-09T16:11:31.879Z",
   "links": {
     "website": "https://ninjasrise.com",
     "discord": "https://discord.com/invite/btfUdFeqmn",
@@ -8,11 +8,11 @@
   },
   "news": [
     {
-      "id": "release-1.0.24",
-      "title": "Ninja's Rise v1.0.24",
+      "id": "release-1.0.26",
+      "title": "Ninja's Rise v1.0.26",
       "date": "dic 2026",
       "tag": "Actualización",
-      "summary": "Modpack sincronizado con 631 archivos listos para jugar en Forge 1.12.2."
+      "summary": "Modpack sincronizado con 629 archivos listos para jugar en Forge 1.12.2."
     }
   ],
   "profiles": [
@@ -21,7 +21,7 @@
       "name": "Ninja's Rise",
       "subtitle": "Modpack Oficial · Forge 1.12.2",
       "description": "Modpack oficial del servidor Ninja's Rise (Forge 1.12.2 + CatServer). Los mods se actualizan automáticamente al iniciar.",
-      "version": "1.0.24",
+      "version": "1.0.26",
       "minecraftVersion": "1.12.2",
       "loader": {
         "type": "forge",
@@ -100,13 +100,6 @@
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/mods/Baryon%20Expansion%20v3.jar",
           "sha256": "7662f1e3164e1c2861cd7e15c620e4b14d15b4f89097ab3a97998d37ee0c6d83",
           "size": 887245,
-          "required": true
-        },
-        {
-          "path": "mods/BetterFoliage-MC1.12-2.3.3.jar",
-          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/mods/BetterFoliage-MC1.12-2.3.3.jar",
-          "sha256": "567cbeb69e77bbf9e776045c790436c65f6477162b07457607a172b075d8ebfe",
-          "size": 864681,
           "required": true
         },
         {
@@ -716,13 +709,6 @@
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/config/betterbiomeblend.cfg",
           "sha256": "fd55b9c7c50d24a1fe54238aa3c2effa3d1951b2f47b856fc2ff43c86056d685",
           "size": 87,
-          "required": true
-        },
-        {
-          "path": "config/betterfoliage.cfg",
-          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/config/betterfoliage.cfg",
-          "sha256": "655f868b3d0c8aa092e4ae62cafa9813816970f1038cbda8e9f06688fa4c5004",
-          "size": 7424,
           "required": true
         },
         {
@@ -4454,8 +4440,8 @@
         {
           "path": "optionsshaders.txt",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/optionsshaders.txt",
-          "sha256": "4f76e41eb0440666e7f6037d6a9873dcb77d54852b5ca65e58fd391d2a885df9",
-          "size": 348,
+          "sha256": "2460ebe0a5444d342b59d52989e04a9a561358c2aeaf8bca9515857750533b2f",
+          "size": 387,
           "required": false,
           "onlyIfMissing": true
         },
