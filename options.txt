@@ -1,7 +1,7 @@
 version:1343
 invertYMouse:false
 mouseSensitivity:0.5
-fov:0.275
+fov:0.0
 gamma:15.0
 saturation:0.0
 renderDistance:18
@@ -9,7 +9,7 @@ guiScale:3
 particles:0
 bobView:true
 anaglyph3d:false
-maxFps:120
+maxFps:160
 fboEnable:true
 difficulty:2
 fancyGraphics:true
@@ -174,10 +174,10 @@ key_key.infinitycopy.desc:0
 key_key.infinitysave.desc:0
 key_key.mcreator.chakra_charge_button:0
 key_key.narutoqoladdon.recharge:45
-key_key.mcreator.special_jutsu_4:0
-key_key.mcreator.special_jutsu_2:0
 key_key.mcreator.special_jutsu_1:0
 key_key.mcreator.special_jutsu_3:0
+key_key.mcreator.special_jutsu_4:0
+key_key.mcreator.special_jutsu_2:0
 key_key.mcreator.special_jutsu_5:0
 key_keybind.universaltweaks.clear_toasts:11:CONTROL
 key_key.vitalityhud.open_settings:0

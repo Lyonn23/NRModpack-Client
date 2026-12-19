@@ -1,6 +1,6 @@
 {
   "manifestVersion": 1,
-  "updatedAt": "2026-12-09T16:11:31.879Z",
+  "updatedAt": "2026-12-19T15:12:20.128Z",
   "links": {
     "website": "https://ninjasrise.com",
     "discord": "https://discord.com/invite/btfUdFeqmn",
@@ -8,11 +8,11 @@
   },
   "news": [
     {
-      "id": "release-1.0.26",
-      "title": "Ninja's Rise v1.0.26",
+      "id": "release-1.0.27",
+      "title": "Ninja's Rise v1.0.27",
       "date": "dic 2026",
       "tag": "Actualización",
-      "summary": "Modpack sincronizado con 629 archivos listos para jugar en Forge 1.12.2."
+      "summary": "Modpack sincronizado con 649 archivos listos para jugar en Forge 1.12.2."
     }
   ],
   "profiles": [
@@ -21,7 +21,7 @@
       "name": "Ninja's Rise",
       "subtitle": "Modpack Oficial · Forge 1.12.2",
       "description": "Modpack oficial del servidor Ninja's Rise (Forge 1.12.2 + CatServer). Los mods se actualizan automáticamente al iniciar.",
-      "version": "1.0.26",
+      "version": "1.0.27",
       "minecraftVersion": "1.12.2",
       "loader": {
         "type": "forge",
@@ -525,8 +525,8 @@
         {
           "path": "mods/talentbound-1.36.jar",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/mods/talentbound-1.36.jar",
-          "sha256": "04ae97361c0c1e3fdca1c9b4a39b98d435a5208866d97f2367985158a0adabb3",
-          "size": 2570615,
+          "sha256": "e351368ccf86ee9c1354a9d8d468f7d0f2e233ba737a7064f9d2652d8fcaee1e",
+          "size": 2914771,
           "required": true
         },
         {
@@ -889,8 +889,8 @@
         {
           "path": "config/customloadingscreen_timings.nbt",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/config/customloadingscreen_timings.nbt",
-          "sha256": "9f770424efb6132ca66f8899e7301c38e2df0d5b7bac9d5e14d3b24a7f336877",
-          "size": 1665,
+          "sha256": "155280c2bcc699ce379e1129f9f152162d1e5a132679d14c800c61fbb65eb1c8",
+          "size": 1606,
           "required": true
         },
         {
@@ -1981,7 +1981,7 @@
         {
           "path": "config/splash.properties",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/config/splash.properties",
-          "sha256": "2e71f7b2646a7941cc7841f163faf44eaeef25499dc6147583e1d789197ab736",
+          "sha256": "5065ed3c97a79386fae04ffafa009fd74e73744c4f13d60f0657a37f45133a52",
           "size": 434,
           "required": true
         },
@@ -3059,29 +3059,29 @@
         {
           "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/lang/en_us.lang",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/lang/en_us.lang",
-          "sha256": "bb1c9236e58dd33708cd645b4c9cdd092adc9f10f5195bdd33dc10b62ef44c44",
-          "size": 7170,
+          "sha256": "cf4a59f821df88a8cb328b3556dca620b3b8ab03278c3af2b6d054f1cb3f3094",
+          "size": 7028,
           "required": true
         },
         {
           "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/lang/es_ar.lang",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/lang/es_ar.lang",
-          "sha256": "5a6419468f7de9c2e1358a1340c123520dbf1f1257758c9c3ccb8d461854ee9e",
-          "size": 2857,
+          "sha256": "2fa266e9b8a78ddc8ae79ce457db8f53e29846d44f080b5e18e910fadd8afd11",
+          "size": 2715,
           "required": true
         },
         {
           "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/lang/es_es.lang",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/lang/es_es.lang",
-          "sha256": "0e87da6851c8fd1cff8e5ec3299daeb2b4d526c2683092096205ccfc322dc8a6",
-          "size": 7432,
+          "sha256": "1b173c052aa02db897ecefe770e3f14d688329f68221858e65e0a2b1bf182193",
+          "size": 7290,
           "required": true
         },
         {
           "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/lang/es_mx.lang",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/lang/es_mx.lang",
-          "sha256": "b189ada892a08a0014e3d302340ebf9ef2eb4f803b636ee44271e8526cf2774f",
-          "size": 4155,
+          "sha256": "d34ee5ff37431154654adc158811df0f1a577859f284646b6e526cb9d20295ac",
+          "size": 4013,
           "required": true
         },
         {
@@ -3444,8 +3444,8 @@
         {
           "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/models/item/hatake_white_fang.json",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/models/item/hatake_white_fang.json",
-          "sha256": "a6e646d735962362403202fcf461c4d4e81aac9bf333288e9d3b3845f5b662f9",
-          "size": 104,
+          "sha256": "4c36be4f7192010a2445274df28a42003dba1ef2668d376bdabc0f2bd4631540",
+          "size": 9753,
           "required": true
         },
         {
@@ -3603,6 +3603,76 @@
           "required": true
         },
         {
+          "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hatake_earth_trap.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hatake_earth_trap.png",
+          "sha256": "0133a301978219b92c7ab42c547030fcae3643e11ec0712a999051578079540a",
+          "size": 1899,
+          "required": true
+        },
+        {
+          "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hatake_legacy_aura.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hatake_legacy_aura.png",
+          "sha256": "5ff6b610e39d1e968eff364a45685da96c50d9d3b159d92212236b1951afe372",
+          "size": 127,
+          "required": true
+        },
+        {
+          "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hatake_ninken_akino.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hatake_ninken_akino.png",
+          "sha256": "4f4b63ce3451c91c8091c1b1e2ec38627eb6d0fc005a05d3d54b957826fecc26",
+          "size": 1482,
+          "required": true
+        },
+        {
+          "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hatake_ninken_bisuke.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hatake_ninken_bisuke.png",
+          "sha256": "da6c56ff0f1409023bd10f24d91a9931b649ce88b4e0524225b76feeadf67bc7",
+          "size": 1380,
+          "required": true
+        },
+        {
+          "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hatake_ninken_bull.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hatake_ninken_bull.png",
+          "sha256": "03ef754134c53b7dd849bb24c903bdae8b449682dd55961cbab7d80264ecc6a9",
+          "size": 1451,
+          "required": true
+        },
+        {
+          "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hatake_ninken_guruko.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hatake_ninken_guruko.png",
+          "sha256": "a7b06306bef2c06d3b774a4f7daf617fb88470576f5ed66e031d4bfb26dd9bce",
+          "size": 1332,
+          "required": true
+        },
+        {
+          "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hatake_ninken_pakkun.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hatake_ninken_pakkun.png",
+          "sha256": "6b72fd47c0ce4cbe38722cc69ea2edef2f2d6e712188827aebec9fecc58aefdf",
+          "size": 1181,
+          "required": true
+        },
+        {
+          "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hatake_ninken_shiba.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hatake_ninken_shiba.png",
+          "sha256": "c17a6e9e1ee74b4214f5a4955a247ee1718e62e970bc998c22c4f4bea595a78e",
+          "size": 1479,
+          "required": true
+        },
+        {
+          "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hatake_ninken_uhei.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hatake_ninken_uhei.png",
+          "sha256": "d952ab1e8e58734d2c74a971fb23b390066e5ff06c8021ee55aa7e6c081bf318",
+          "size": 1324,
+          "required": true
+        },
+        {
+          "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hatake_ninken_urushi.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hatake_ninken_urushi.png",
+          "sha256": "cbebc5181f0b4bdabac77ca94ba73d0eda1983df42d22f481a51d611a52cde5f",
+          "size": 1455,
+          "required": true
+        },
+        {
           "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hatake_white_fang.png",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hatake_white_fang.png",
           "sha256": "7d9aafd2a995048c5c62e6a537bcffd6aa6e3da3cbbf6c29b1fab26c0225db27",
@@ -3610,10 +3680,17 @@
           "required": true
         },
         {
+          "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hatake_white_slash.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hatake_white_slash.png",
+          "sha256": "f68eae4f4895574dd78fe15297f099ad14f6c966e8f4732d4d418dbae007098d",
+          "size": 193,
+          "required": true
+        },
+        {
           "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hiruko_bandages.png",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hiruko_bandages.png",
-          "sha256": "e7bb3661dcdb845f11af25b932bfed02300a104ebd96bb26f78b0a4702e4facb",
-          "size": 975,
+          "sha256": "c2a64a9dbe1c7c3d9600cb3029eb71bb35ffc9ea8177249f939a1e8cf20d7e47",
+          "size": 456,
           "required": true
         },
         {
@@ -3621,6 +3698,34 @@
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hiruko_chimera_aura.png",
           "sha256": "6e2b0d0253cc68a6f2a0208bcb1100adde510eac3ee4fa93bc393edeb01622f8",
           "size": 506,
+          "required": true
+        },
+        {
+          "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hiruko_chimera_beast.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hiruko_chimera_beast.png",
+          "sha256": "de2ed044db8d975eb613f19753d633d0f6ab1d46b126a67e2666c8774d1cef47",
+          "size": 9709,
+          "required": true
+        },
+        {
+          "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hiruko_chimera_bird.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hiruko_chimera_bird.png",
+          "sha256": "a8f9a67c12b34f4b750f917a656e2a9e4a45497540243898e9e610a3634379f0",
+          "size": 5302,
+          "required": true
+        },
+        {
+          "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hiruko_chimera_snake.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hiruko_chimera_snake.png",
+          "sha256": "9b10296ccb30520a20d1d7217e67c91106884ec405283d7debde7f92f09535b5",
+          "size": 4769,
+          "required": true
+        },
+        {
+          "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hiruko_judgment_beam.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/hiruko_judgment_beam.png",
+          "sha256": "3d2666a9c36c9196c0c0b6a04570a4dc1d976a1ac2e51345517ecf8adf73edd0",
+          "size": 435,
           "required": true
         },
         {
@@ -3817,6 +3922,27 @@
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/kurama_ido_demon.png",
           "sha256": "10e7c73af7a6b4596f627f649801e1c4e31c1ab11cf00b883b34e0a377b7d292",
           "size": 56525,
+          "required": true
+        },
+        {
+          "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/namikaze_entity_mark.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/namikaze_entity_mark.png",
+          "sha256": "cdc2d8f6de84565c3c275e2504e0c9537aca4a2f3c93e0a97829e725b72c9fbb",
+          "size": 513,
+          "required": true
+        },
+        {
+          "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/namikaze_guiding_barrier.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/namikaze_guiding_barrier.png",
+          "sha256": "b3565a888de81ed2cbcb6d3da378ee4c7b823455acb2dc319a209709d71d031b",
+          "size": 3151,
+          "required": true
+        },
+        {
+          "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/namikaze_seal_marker.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/textures/entity/namikaze_seal_marker.png",
+          "sha256": "eea17ed7afd05f221be38dc30e30a05e5bc8bcac2ce236f7ee8fb0f0713389f5",
+          "size": 391,
           "required": true
         },
         {
@@ -4352,6 +4478,20 @@
           "required": true
         },
         {
+          "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/textures/particle/hatake_legacy_bolt.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/textures/particle/hatake_legacy_bolt.png",
+          "sha256": "0572ae0d69be887e1dc204ce5bf085d77d27680fbddbe02224628059e4acfe3f",
+          "size": 300,
+          "required": true
+        },
+        {
+          "path": "resourcepacks/NinjaScroll_UI/assets/talentbound/textures/particle/namikaze_flash_bolt.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/talentbound/textures/particle/namikaze_flash_bolt.png",
+          "sha256": "b3f3d05b4b8c2e77814bcb7335425e77660cf2cfe085a70a707f7f4e96259d36",
+          "size": 309,
+          "required": true
+        },
+        {
           "path": "resourcepacks/NinjaScroll_UI/clan_crests_sheet.png",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/clan_crests_sheet.png",
           "sha256": "d03a26983a2291879929eb117858b54495d69aee7915fc9346c520124df34452",
@@ -4424,8 +4564,8 @@
         {
           "path": "options.txt",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/options.txt",
-          "sha256": "8cab04eea87cca92350200c985d6d451f591cdb30f6448416c9d2f21d9561501",
-          "size": 5954,
+          "sha256": "a7758fdf30c4ba0c18ef7efe628ab616b53efe8c1c40a8a0a828bf30423d07cd",
+          "size": 5952,
           "required": false,
           "onlyIfMissing": true
         },
@@ -4440,8 +4580,8 @@
         {
           "path": "optionsshaders.txt",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/optionsshaders.txt",
-          "sha256": "2460ebe0a5444d342b59d52989e04a9a561358c2aeaf8bca9515857750533b2f",
-          "size": 387,
+          "sha256": "6cb2f145249f6388304b52adc644c93736f40716a0bc23addb5f3475512d5ca8",
+          "size": 348,
           "required": false,
           "onlyIfMissing": true
         },
