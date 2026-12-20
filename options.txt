@@ -12,9 +12,9 @@ anaglyph3d:false
 maxFps:160
 fboEnable:true
 difficulty:2
-fancyGraphics:true
+fancyGraphics:false
 ao:1
-renderClouds:true
+renderClouds:fast
 resourcePacks:["narutoshippuden_1.12.2.zip","Aurin\u0027s ShinobiCraft Icons 1.12.2-1.1.2.zip","No_Ryo_Drops.zip","PlacasNinja.zip","LowOnFire_1.12.zip","NinjaScroll_UI"]
 incompatibleResourcePacks:[]
 lastServer:
@@ -88,7 +88,6 @@ key_key.hotbar.9:10
 key_of.key.zoom:46:SHIFT
 key_Reload Menu | CTRL + ALT + :19
 key_Toggle Customization Overlay | CTRL + ALT + :0
-key_key.betterfoliage.gui:66
 key_cos.key.opencosarmorinventory:0
 key_Scene1 start/pause:0
 key_Scene2 start/pause:0
@@ -174,10 +173,10 @@ key_key.infinitycopy.desc:0
 key_key.infinitysave.desc:0
 key_key.mcreator.chakra_charge_button:0
 key_key.narutoqoladdon.recharge:45
-key_key.mcreator.special_jutsu_1:0
 key_key.mcreator.special_jutsu_3:0
-key_key.mcreator.special_jutsu_4:0
 key_key.mcreator.special_jutsu_2:0
+key_key.mcreator.special_jutsu_1:0
+key_key.mcreator.special_jutsu_4:0
 key_key.mcreator.special_jutsu_5:0
 key_keybind.universaltweaks.clear_toasts:11:CONTROL
 key_key.vitalityhud.open_settings:0
