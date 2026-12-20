@@ -1,6 +1,6 @@
 {
   "manifestVersion": 1,
-  "updatedAt": "2026-12-19T15:12:20.128Z",
+  "updatedAt": "2026-12-20T22:16:52.852Z",
   "links": {
     "website": "https://ninjasrise.com",
     "discord": "https://discord.com/invite/btfUdFeqmn",
@@ -8,8 +8,8 @@
   },
   "news": [
     {
-      "id": "release-1.0.27",
-      "title": "Ninja's Rise v1.0.27",
+      "id": "release-1.0.28",
+      "title": "Ninja's Rise v1.0.28",
       "date": "dic 2026",
       "tag": "Actualización",
       "summary": "Modpack sincronizado con 649 archivos listos para jugar en Forge 1.12.2."
@@ -21,7 +21,7 @@
       "name": "Ninja's Rise",
       "subtitle": "Modpack Oficial · Forge 1.12.2",
       "description": "Modpack oficial del servidor Ninja's Rise (Forge 1.12.2 + CatServer). Los mods se actualizan automáticamente al iniciar.",
-      "version": "1.0.27",
+      "version": "1.0.28",
       "minecraftVersion": "1.12.2",
       "loader": {
         "type": "forge",
@@ -889,8 +889,8 @@
         {
           "path": "config/customloadingscreen_timings.nbt",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/config/customloadingscreen_timings.nbt",
-          "sha256": "155280c2bcc699ce379e1129f9f152162d1e5a132679d14c800c61fbb65eb1c8",
-          "size": 1606,
+          "sha256": "fe48369bd5317403e9954afb0f8f0c07dfa4583f9a63ad09196e9e52ebbb17b5",
+          "size": 1658,
           "required": true
         },
         {
@@ -1659,8 +1659,8 @@
         {
           "path": "config/jei/worldSettings.cfg",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/config/jei/worldSettings.cfg",
-          "sha256": "c459af43a6b6999a95b6d52c4b48501a5f8d5320c51745c7f3da68ef6023d8e7",
-          "size": 1379,
+          "sha256": "3c842c951d9583a5547e4b5610858c1cde6d197ae7862ac29500ca829bbcc8f1",
+          "size": 1475,
           "required": true
         },
         {
@@ -1981,7 +1981,7 @@
         {
           "path": "config/splash.properties",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/config/splash.properties",
-          "sha256": "5065ed3c97a79386fae04ffafa009fd74e73744c4f13d60f0657a37f45133a52",
+          "sha256": "6a2876d411ff7932685a122e4e88fea44768ce639d67a4ff289b975b53666119",
           "size": 434,
           "required": true
         },
@@ -2359,8 +2359,8 @@
         {
           "path": "fancymenu_data/last_world.fmdata",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/fancymenu_data/last_world.fmdata",
-          "sha256": "408decff673892bb668d5e2efced7d8db40ac2ca3bd368d6db989d00dd2ee0e2",
-          "size": 77,
+          "sha256": "e80be96980df254fad27ee6c1b139e25971466568e14373e35c6e8c27ccf493c",
+          "size": 78,
           "required": true
         },
         {
