@@ -1,6 +1,6 @@
 {
   "manifestVersion": 1,
-  "updatedAt": "2026-12-26T17:28:09.080Z",
+  "updatedAt": "2026-12-26T17:31:58.257Z",
   "links": {
     "website": "https://ninjasrise.com",
     "discord": "https://discord.com/invite/btfUdFeqmn",
@@ -8,8 +8,8 @@
   },
   "news": [
     {
-      "id": "release-1.0.37",
-      "title": "Ninja's Rise v1.0.37",
+      "id": "release-1.0.38",
+      "title": "Ninja's Rise v1.0.38",
       "date": "dic 2026",
       "tag": "Actualización",
       "summary": "Modpack sincronizado con 649 archivos listos para jugar en Forge 1.12.2."
@@ -21,7 +21,7 @@
       "name": "Ninja's Rise",
       "subtitle": "Modpack Oficial · Forge 1.12.2",
       "description": "Modpack oficial del servidor Ninja's Rise (Forge 1.12.2 + CatServer). Los mods se actualizan automáticamente al iniciar.",
-      "version": "1.0.37",
+      "version": "1.0.38",
       "minecraftVersion": "1.12.2",
       "loader": {
         "type": "forge",
@@ -224,8 +224,8 @@
         {
           "path": "mods/Naruto Customizer v2.jar",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/mods/Naruto%20Customizer%20v2.jar",
-          "sha256": "ddd4c3ed9c2eabcaf15480ed40379c956be097c12481c516ee7b60881ea99d63",
-          "size": 8132892,
+          "sha256": "2386156620d467ac71ccecb99d5b9af52c626afa72f9747f7f5dd7854b73f217",
+          "size": 8194610,
           "required": true
         },
         {
@@ -2660,15 +2660,15 @@
         {
           "path": "resourcepacks/NinjaScroll_UI/assets/naruto_customizer/textures/arrow_active.png",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/naruto_customizer/textures/arrow_active.png",
-          "sha256": "ca21d82b8b2f53a22a0a58b697ccc7d1a93eeb72153452aa03fa4d32b39ac003",
-          "size": 696,
+          "sha256": "6d99e616ec5f5a44d15e4a4225326c761a5d40b5b6774e85f8f7ec8b8bfe51cf",
+          "size": 828,
           "required": true
         },
         {
           "path": "resourcepacks/NinjaScroll_UI/assets/naruto_customizer/textures/arrow_inactive.png",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/naruto_customizer/textures/arrow_inactive.png",
-          "sha256": "a2276abfdbc65574f5cfa0da7ce6f217757cbfd154084e990a9f33c10414ccec",
-          "size": 674,
+          "sha256": "a2629fcebf6a5b43a251cd80fe8d790c8779f8005f08944d990632d71386d6e5",
+          "size": 799,
           "required": true
         },
         {
@@ -2681,64 +2681,64 @@
         {
           "path": "resourcepacks/NinjaScroll_UI/assets/naruto_customizer/textures/customizer_enter.png",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/naruto_customizer/textures/customizer_enter.png",
-          "sha256": "c2b529e718ea4626416ac0592e3422cfcd69297dd5c8aa664596e0fdca916579",
-          "size": 5638,
+          "sha256": "cfad17a6dc7bea46af1791ca2d6c8165a08680e0db87658dac541a3923dccb30",
+          "size": 5693,
           "required": true
         },
         {
           "path": "resourcepacks/NinjaScroll_UI/assets/naruto_customizer/textures/customizer_enter_active.png",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/naruto_customizer/textures/customizer_enter_active.png",
-          "sha256": "1acbb255c7dd8a8ff90a37730bbde9328b2b0713b947b1d016fec1ba1b4d02f2",
-          "size": 5678,
+          "sha256": "ac39054262fc94146dbdf1f484c8e28cb0d4d46f1416317c3d5c9a6f449f9c0c",
+          "size": 5699,
           "required": true
         },
         {
           "path": "resourcepacks/NinjaScroll_UI/assets/naruto_customizer/textures/customizer_palette_frame.png",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/naruto_customizer/textures/customizer_palette_frame.png",
-          "sha256": "7432df7eb673e0a76a2cea5a30a0faf850447fb0f72a93c8627e7081bf7ebcfa",
-          "size": 6228,
+          "sha256": "69d0d429773339cf397bd6a57a65e7865ccf629a99719cb3c2e488829e88cd2e",
+          "size": 13899,
           "required": true
         },
         {
           "path": "resourcepacks/NinjaScroll_UI/assets/naruto_customizer/textures/customizer_panel.png",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/naruto_customizer/textures/customizer_panel.png",
-          "sha256": "4c4736316268d86e1c582b90155b91202624ff6a367a72802d1563f11e120ccb",
-          "size": 52236,
+          "sha256": "8e47159d9635cf79971db893ced54058dc2cd7157a75dffc49789c677c61aa92",
+          "size": 140428,
           "required": true
         },
         {
           "path": "resourcepacks/NinjaScroll_UI/assets/naruto_customizer/textures/tab1.png",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/naruto_customizer/textures/tab1.png",
-          "sha256": "d02f41e82b4ceabe561e047366fff399a70fffd83a453fc37ce5aacf50d55f26",
-          "size": 19143,
+          "sha256": "d60f8179bd0a663179964a3c80f5b0237a6906fb49d953ac5d43827fe00bfee5",
+          "size": 16353,
           "required": true
         },
         {
           "path": "resourcepacks/NinjaScroll_UI/assets/naruto_customizer/textures/tab2.png",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/naruto_customizer/textures/tab2.png",
-          "sha256": "de4d4851dafcf47fdd61d758b81a2e498ad8579c249955aca1e5f2440bc7e1f0",
-          "size": 14569,
+          "sha256": "7077a16c5be38744c97ea2a8762d9ac37e3924acf5d20decc1c2469953d26b62",
+          "size": 12427,
           "required": true
         },
         {
           "path": "resourcepacks/NinjaScroll_UI/assets/naruto_customizer/textures/tab3.png",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/naruto_customizer/textures/tab3.png",
-          "sha256": "c374fa8f01c53a3a3482bcbe8949a347fbe6f0450abccc5c06cf151241aa2dbc",
-          "size": 13537,
+          "sha256": "653a0032d629c1c3f56b8f8d5d3899f11e73f445411946227c8a0bdf7bc4bd28",
+          "size": 11462,
           "required": true
         },
         {
           "path": "resourcepacks/NinjaScroll_UI/assets/naruto_customizer/textures/tab4.png",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/naruto_customizer/textures/tab4.png",
-          "sha256": "2d80547646fcd10a4bcdee5f5e03a09d5b8e0b296de77ded55f5dde648c528d8",
-          "size": 18530,
+          "sha256": "7bc303244f3f7f9b1359ad435d1edc76f69be9a8b49811c7e58f7c6a6b03ed3b",
+          "size": 16080,
           "required": true
         },
         {
           "path": "resourcepacks/NinjaScroll_UI/assets/naruto_customizer/textures/tab_active.png",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/naruto_customizer/textures/tab_active.png",
-          "sha256": "e2618fd2e6d918a8f959b03c6ef65efd3948ca77d069c71cc58255be3367f535",
-          "size": 1211,
+          "sha256": "7970a170954c6c5d4164abbe1e8161a5156dda1d2f79d675e52bb21a8cd4d18c",
+          "size": 1464,
           "required": true
         },
         {
