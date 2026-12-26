@@ -1,6 +1,6 @@
 {
   "manifestVersion": 1,
-  "updatedAt": "2026-12-26T17:31:58.257Z",
+  "updatedAt": "2026-12-26T18:00:03.780Z",
   "links": {
     "website": "https://ninjasrise.com",
     "discord": "https://discord.com/invite/btfUdFeqmn",
@@ -8,8 +8,8 @@
   },
   "news": [
     {
-      "id": "release-1.0.38",
-      "title": "Ninja's Rise v1.0.38",
+      "id": "release-1.0.39",
+      "title": "Ninja's Rise v1.0.39",
       "date": "dic 2026",
       "tag": "Actualización",
       "summary": "Modpack sincronizado con 649 archivos listos para jugar en Forge 1.12.2."
@@ -21,7 +21,7 @@
       "name": "Ninja's Rise",
       "subtitle": "Modpack Oficial · Forge 1.12.2",
       "description": "Modpack oficial del servidor Ninja's Rise (Forge 1.12.2 + CatServer). Los mods se actualizan automáticamente al iniciar.",
-      "version": "1.0.38",
+      "version": "1.0.39",
       "minecraftVersion": "1.12.2",
       "loader": {
         "type": "forge",
@@ -224,8 +224,8 @@
         {
           "path": "mods/Naruto Customizer v2.jar",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/mods/Naruto%20Customizer%20v2.jar",
-          "sha256": "2386156620d467ac71ccecb99d5b9af52c626afa72f9747f7f5dd7854b73f217",
-          "size": 8194610,
+          "sha256": "321cf8530c242b8ce464edf48b992afd5c108b287218d8f93d55fe93ce0af132",
+          "size": 8403591,
           "required": true
         },
         {
