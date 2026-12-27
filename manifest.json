@@ -1,6 +1,6 @@
 {
   "manifestVersion": 1,
-  "updatedAt": "2026-12-26T23:59:44.700Z",
+  "updatedAt": "2026-12-27T00:12:01.737Z",
   "links": {
     "website": "https://ninjasrise.com",
     "discord": "https://discord.com/invite/btfUdFeqmn",
@@ -8,8 +8,8 @@
   },
   "news": [
     {
-      "id": "release-1.0.70",
-      "title": "Ninja's Rise v1.0.70",
+      "id": "release-1.0.71",
+      "title": "Ninja's Rise v1.0.71",
       "date": "dic 2026",
       "tag": "Actualización",
       "summary": "Modpack sincronizado con 650 archivos listos para jugar en Forge 1.12.2."
@@ -21,7 +21,7 @@
       "name": "Ninja's Rise",
       "subtitle": "Modpack Oficial · Forge 1.12.2",
       "description": "Modpack oficial del servidor Ninja's Rise (Forge 1.12.2 + CatServer). Los mods se actualizan automáticamente al iniciar.",
-      "version": "1.0.70",
+      "version": "1.0.71",
       "minecraftVersion": "1.12.2",
       "loader": {
         "type": "forge",
@@ -196,8 +196,8 @@
         {
           "path": "mods/HairPhysicsAddon-1.0.0.jar",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/mods/HairPhysicsAddon-1.0.0.jar",
-          "sha256": "0fff75e193cdd28beb550b4f81313fcc9578171246731771e7f3d449da95c3e8",
-          "size": 70183,
+          "sha256": "44c2e84fca643ebc36500aa030d4e7b75d2cd124f4eda99099f51520817c201f",
+          "size": 70478,
           "required": true
         },
         {
