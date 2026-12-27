@@ -1,5 +1,5 @@
-#Mon Dec 07 14:01:17 COT 2026
-shaderPack=OFF
+#Fri Dec 25 02:08:14 COT 2026
+shaderPack=Sildur's Vibrant Shaders v2.02 Extreme.zip
 antialiasingLevel=0
 normalMapEnabled=true
 specularMapEnabled=true

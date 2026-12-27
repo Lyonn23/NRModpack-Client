@@ -1,6 +1,6 @@
 {
   "manifestVersion": 1,
-  "updatedAt": "2026-12-27T17:57:55.583Z",
+  "updatedAt": "2026-12-27T18:45:36.888Z",
   "links": {
     "website": "https://ninjasrise.com",
     "discord": "https://discord.com/invite/btfUdFeqmn",
@@ -8,8 +8,8 @@
   },
   "news": [
     {
-      "id": "release-1.0.108",
-      "title": "Ninja's Rise v1.0.108",
+      "id": "release-1.0.109",
+      "title": "Ninja's Rise v1.0.109",
       "date": "dic 2026",
       "tag": "Actualización",
       "summary": "Modpack sincronizado con 651 archivos listos para jugar en Forge 1.12.2."
@@ -21,7 +21,7 @@
       "name": "Ninja's Rise",
       "subtitle": "Modpack Oficial · Forge 1.12.2",
       "description": "Modpack oficial del servidor Ninja's Rise (Forge 1.12.2 + CatServer). Los mods se actualizan automáticamente al iniciar.",
-      "version": "1.0.108",
+      "version": "1.0.109",
       "minecraftVersion": "1.12.2",
       "loader": {
         "type": "forge",
@@ -903,8 +903,8 @@
         {
           "path": "config/customloadingscreen_timings.nbt",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/config/customloadingscreen_timings.nbt",
-          "sha256": "cdd4350480ad916e548f27b725cb09a4654ffa7e7baa45cf524380b73099d25d",
-          "size": 1592,
+          "sha256": "535b0c77100dc313e6f4e11ff31e30c52a84438ad6d713d815924df82f8f0084",
+          "size": 1607,
           "required": true
         },
         {
@@ -1673,8 +1673,8 @@
         {
           "path": "config/jei/worldSettings.cfg",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/config/jei/worldSettings.cfg",
-          "sha256": "3c842c951d9583a5547e4b5610858c1cde6d197ae7862ac29500ca829bbcc8f1",
-          "size": 1475,
+          "sha256": "d1f537d51e57f90f41418020d9c3993c40681c75689e7844df02356901be225a",
+          "size": 1534,
           "required": true
         },
         {
@@ -1995,7 +1995,7 @@
         {
           "path": "config/splash.properties",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/config/splash.properties",
-          "sha256": "e54b8a96aa7bb7ccfb2dfa69c73cd548e6c1afd411f5ab542e5aa72dfa245a6a",
+          "sha256": "da42659799cb2c23b98e1ba0b47f516f0d763aff36112b5c363385363e99c305",
           "size": 434,
           "required": true
         },
@@ -4578,8 +4578,8 @@
         {
           "path": "options.txt",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/options.txt",
-          "sha256": "de3d47e1e59a131c1036173cdd2e038cc45352a15f996ea305a46d6be795b7a4",
-          "size": 5924,
+          "sha256": "bbb13e3ecec44c9f64aa5956b68191437668906d5e2db3af3e571ed1d9e84eaf",
+          "size": 5926,
           "required": false,
           "onlyIfMissing": true
         },
@@ -4594,8 +4594,8 @@
         {
           "path": "optionsshaders.txt",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/optionsshaders.txt",
-          "sha256": "6cb2f145249f6388304b52adc644c93736f40716a0bc23addb5f3475512d5ca8",
-          "size": 348,
+          "sha256": "f87238903523b732b111382b8c29c8f6ed4284db3f04e00252f64ca1c4a91eb2",
+          "size": 387,
           "required": false,
           "onlyIfMissing": true
         },
