@@ -1,6 +1,6 @@
 {
   "manifestVersion": 1,
-  "updatedAt": "2026-12-27T22:44:10.466Z",
+  "updatedAt": "2026-12-27T22:45:37.007Z",
   "links": {
     "website": "https://ninjasrise.com",
     "discord": "https://discord.com/invite/btfUdFeqmn",
@@ -8,11 +8,11 @@
   },
   "news": [
     {
-      "id": "release-1.0.119",
-      "title": "Ninja's Rise v1.0.119",
+      "id": "release-1.0.120",
+      "title": "Ninja's Rise v1.0.120",
       "date": "dic 2026",
       "tag": "Actualización",
-      "summary": "Modpack sincronizado con 652 archivos listos para jugar en Forge 1.12.2."
+      "summary": "Modpack sincronizado con 651 archivos listos para jugar en Forge 1.12.2."
     }
   ],
   "profiles": [
@@ -21,7 +21,7 @@
       "name": "Ninja's Rise",
       "subtitle": "Modpack Oficial · Forge 1.12.2",
       "description": "Modpack oficial del servidor Ninja's Rise (Forge 1.12.2 + CatServer). Los mods se actualizan automáticamente al iniciar.",
-      "version": "1.0.119",
+      "version": "1.0.120",
       "minecraftVersion": "1.12.2",
       "loader": {
         "type": "forge",
@@ -163,13 +163,6 @@
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/mods/CustomNPCs_1.12.2-(05Jul20).jar",
           "sha256": "2759356b95ffb6a88c14997ff508dfe30f66abaa8e2d8029e18e02dcb57bc8cc",
           "size": 9911871,
-          "required": true
-        },
-        {
-          "path": "mods/DojutsuOverhaulAddon-1.0.5.jar",
-          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/mods/DojutsuOverhaulAddon-1.0.5.jar",
-          "sha256": "51ac85226a8587f6b2af8b99111e9147b4ee72cd64c24fff7d85e5069753a84a",
-          "size": 20158172,
           "required": true
         },
         {
