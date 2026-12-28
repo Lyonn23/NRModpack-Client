@@ -1,6 +1,6 @@
 {
   "manifestVersion": 1,
-  "updatedAt": "2026-12-28T15:47:57.936Z",
+  "updatedAt": "2026-12-28T16:01:52.753Z",
   "links": {
     "website": "https://ninjasrise.com",
     "discord": "https://discord.com/invite/btfUdFeqmn",
@@ -8,8 +8,8 @@
   },
   "news": [
     {
-      "id": "release-1.0.139",
-      "title": "Ninja's Rise v1.0.139",
+      "id": "release-1.0.141",
+      "title": "Ninja's Rise v1.0.141",
       "date": "dic 2026",
       "tag": "Actualización",
       "summary": "Modpack sincronizado con 652 archivos listos para jugar en Forge 1.12.2."
@@ -21,7 +21,7 @@
       "name": "Ninja's Rise",
       "subtitle": "Modpack Oficial · Forge 1.12.2",
       "description": "Modpack oficial del servidor Ninja's Rise (Forge 1.12.2 + CatServer). Los mods se actualizan automáticamente al iniciar.",
-      "version": "1.0.139",
+      "version": "1.0.141",
       "minecraftVersion": "1.12.2",
       "loader": {
         "type": "forge",
@@ -224,8 +224,8 @@
         {
           "path": "mods/JutsuWheelAddon-1.0.0.jar",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/mods/JutsuWheelAddon-1.0.0.jar",
-          "sha256": "5ed89f63a8e86b374bf307452f66bfa25e8b9139c034cd45dc44b35e9f11940c",
-          "size": 55820,
+          "sha256": "6d9d111be0363cf5fe576575bd9a2eca49ea9ec5a360619746260272a36911fb",
+          "size": 56915,
           "required": true
         },
         {
