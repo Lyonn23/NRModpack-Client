@@ -1,6 +1,6 @@
 {
   "manifestVersion": 1,
-  "updatedAt": "2026-12-29T01:07:40.396Z",
+  "updatedAt": "2026-12-29T01:11:49.532Z",
   "links": {
     "website": "https://ninjasrise.com",
     "discord": "https://discord.com/invite/btfUdFeqmn",
@@ -8,11 +8,11 @@
   },
   "news": [
     {
-      "id": "release-1.0.146",
-      "title": "Ninja's Rise v1.0.146",
+      "id": "release-1.0.147",
+      "title": "Ninja's Rise v1.0.147",
       "date": "dic 2026",
       "tag": "Actualización",
-      "summary": "Modpack sincronizado con 651 archivos listos para jugar en Forge 1.12.2."
+      "summary": "Modpack sincronizado con 653 archivos listos para jugar en Forge 1.12.2."
     }
   ],
   "profiles": [
@@ -21,7 +21,7 @@
       "name": "Ninja's Rise",
       "subtitle": "Modpack Oficial · Forge 1.12.2",
       "description": "Modpack oficial del servidor Ninja's Rise (Forge 1.12.2 + CatServer). Los mods se actualizan automáticamente al iniciar.",
-      "version": "1.0.146",
+      "version": "1.0.147",
       "minecraftVersion": "1.12.2",
       "loader": {
         "type": "forge",
@@ -303,6 +303,13 @@
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/mods/SharinganAddon%20v1.0.jar",
           "sha256": "2ea19ac98eab4bbf50b32c1f1269ae08bd82206d3a3fa4e1f0039af6b676e93a",
           "size": 1054428,
+          "required": true
+        },
+        {
+          "path": "mods/ShinobiSkillsAddon-1.0.0.jar",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/mods/ShinobiSkillsAddon-1.0.0.jar",
+          "sha256": "cc4a051d8bfe983e9fa9905d53a59366d73db2616f908d3865596c9657e9f415",
+          "size": 56070,
           "required": true
         },
         {
@@ -1983,6 +1990,13 @@
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/config/shinobiaddon/Water_Jutsus.cfg",
           "sha256": "6cd3bca304d14c0967b83b5159fe27efb3e1ebe895328f8bf377f29d2d5bb849",
           "size": 7759,
+          "required": true
+        },
+        {
+          "path": "config/shinobiskills_keys.properties",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/config/shinobiskills_keys.properties",
+          "sha256": "df492d48712e32951bbbca33fd47cd46e32579d64c68b4f0057c00e76b7cc604",
+          "size": 163,
           "required": true
         },
         {
