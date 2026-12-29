@@ -1,6 +1,6 @@
 {
   "manifestVersion": 1,
-  "updatedAt": "2026-12-29T03:21:14.785Z",
+  "updatedAt": "2026-12-29T03:29:38.417Z",
   "links": {
     "website": "https://ninjasrise.com",
     "discord": "https://discord.com/invite/btfUdFeqmn",
@@ -8,8 +8,8 @@
   },
   "news": [
     {
-      "id": "release-1.0.153",
-      "title": "Ninja's Rise v1.0.153",
+      "id": "release-1.0.154",
+      "title": "Ninja's Rise v1.0.154",
       "date": "dic 2026",
       "tag": "Actualización",
       "summary": "Modpack sincronizado con 653 archivos listos para jugar en Forge 1.12.2."
@@ -21,7 +21,7 @@
       "name": "Ninja's Rise",
       "subtitle": "Modpack Oficial · Forge 1.12.2",
       "description": "Modpack oficial del servidor Ninja's Rise (Forge 1.12.2 + CatServer). Los mods se actualizan automáticamente al iniciar.",
-      "version": "1.0.153",
+      "version": "1.0.154",
       "minecraftVersion": "1.12.2",
       "loader": {
         "type": "forge",
@@ -306,10 +306,10 @@
           "required": true
         },
         {
-          "path": "mods/ShinobiSkillsAddon-1.1.3.jar",
-          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/mods/ShinobiSkillsAddon-1.1.3.jar",
-          "sha256": "e798a7d2dceaf98a8e02b3dc6ec079a8801a3e57e5eb0bf6bdb6a1b0cb58af64",
-          "size": 130807,
+          "path": "mods/ShinobiSkillsAddon-1.1.4.jar",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/mods/ShinobiSkillsAddon-1.1.4.jar",
+          "sha256": "c894f6b054873979c5b005f7161bdc277e4a525b71b7faa57868eab738f7a527",
+          "size": 130108,
           "required": true
         },
         {
