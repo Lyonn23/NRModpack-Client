@@ -1,6 +1,6 @@
 {
   "manifestVersion": 1,
-  "updatedAt": "2027-01-01T20:35:05.598Z",
+  "updatedAt": "2027-01-01T23:37:56.554Z",
   "links": {
     "website": "https://ninjasrise.com",
     "discord": "https://discord.com/invite/btfUdFeqmn",
@@ -8,8 +8,8 @@
   },
   "news": [
     {
-      "id": "release-1.0.166",
-      "title": "Ninja's Rise v1.0.166",
+      "id": "release-1.0.169",
+      "title": "Ninja's Rise v1.0.169",
       "date": "ene 2027",
       "tag": "Actualización",
       "summary": "Modpack sincronizado con 659 archivos listos para jugar en Forge 1.12.2."
@@ -21,7 +21,7 @@
       "name": "Ninja's Rise",
       "subtitle": "Modpack Oficial · Forge 1.12.2",
       "description": "Modpack oficial del servidor Ninja's Rise (Forge 1.12.2 + CatServer). Los mods se actualizan automáticamente al iniciar.",
-      "version": "1.0.166",
+      "version": "1.0.169",
       "minecraftVersion": "1.12.2",
       "loader": {
         "type": "forge",
@@ -672,8 +672,8 @@
         {
           "path": "config/ambientsounds.cfg",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/config/ambientsounds.cfg",
-          "sha256": "1126bb70caa6948abe27d5b152204b0e549aa8d114d32924b31489ad14588e16",
-          "size": 6243,
+          "sha256": "68d954db0bd2a9daf13cd300ca89b8179f0ae8d51fa62ce03343962df527193c",
+          "size": 2800,
           "required": true
         },
         {
@@ -910,8 +910,8 @@
         {
           "path": "config/customloadingscreen_timings.nbt",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/config/customloadingscreen_timings.nbt",
-          "sha256": "535b0c77100dc313e6f4e11ff31e30c52a84438ad6d713d815924df82f8f0084",
-          "size": 1607,
+          "sha256": "9996959ea7908ca29e67a5ed7d5fe3d24c81f80fd69e573a09ecf34abe5e5e64",
+          "size": 1632,
           "required": true
         },
         {
@@ -2009,7 +2009,7 @@
         {
           "path": "config/splash.properties",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/config/splash.properties",
-          "sha256": "cdc977018a3ca58ee0210dc790bb18014f15000e9e65b7e8893375c65582ac96",
+          "sha256": "14761f622abc891e918eb7e60acdf00d5cc18f609f66d8b91539395acfe20ffa",
           "size": 434,
           "required": true
         },
