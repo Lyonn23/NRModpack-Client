@@ -1,6 +1,6 @@
 {
   "manifestVersion": 1,
-  "updatedAt": "2026-12-29T17:21:38.165Z",
+  "updatedAt": "2027-01-01T20:33:56.202Z",
   "links": {
     "website": "https://ninjasrise.com",
     "discord": "https://discord.com/invite/btfUdFeqmn",
@@ -8,11 +8,11 @@
   },
   "news": [
     {
-      "id": "release-1.0.162",
-      "title": "Ninja's Rise v1.0.162",
-      "date": "dic 2026",
+      "id": "release-1.0.163",
+      "title": "Ninja's Rise v1.0.163",
+      "date": "ene 2027",
       "tag": "Actualización",
-      "summary": "Modpack sincronizado con 653 archivos listos para jugar en Forge 1.12.2."
+      "summary": "Modpack sincronizado con 659 archivos listos para jugar en Forge 1.12.2."
     }
   ],
   "profiles": [
@@ -21,7 +21,7 @@
       "name": "Ninja's Rise",
       "subtitle": "Modpack Oficial · Forge 1.12.2",
       "description": "Modpack oficial del servidor Ninja's Rise (Forge 1.12.2 + CatServer). Los mods se actualizan automáticamente al iniciar.",
-      "version": "1.0.162",
+      "version": "1.0.163",
       "minecraftVersion": "1.12.2",
       "loader": {
         "type": "forge",
@@ -2637,6 +2637,41 @@
           "required": true
         },
         {
+          "path": "resourcepacks/NinjaScroll_UI/assets/customnpcs/textures/gui/bankchest.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/customnpcs/textures/gui/bankchest.png",
+          "sha256": "d2bd1cca657bcc6a7afcb8d2ead875baf4885b0259a6531106581eb2768f574d",
+          "size": 2361,
+          "required": true
+        },
+        {
+          "path": "resourcepacks/NinjaScroll_UI/assets/customnpcs/textures/gui/carpentry.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/customnpcs/textures/gui/carpentry.png",
+          "sha256": "ea786c3bd099b1b77e8c91b414c0d13141009f17e8f5cf9a03dd28c473fa61e9",
+          "size": 2196,
+          "required": true
+        },
+        {
+          "path": "resourcepacks/NinjaScroll_UI/assets/customnpcs/textures/gui/slot.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/customnpcs/textures/gui/slot.png",
+          "sha256": "8518bbc93d897174a2a9690ee228abdda939acf893b62e2760bdf6c922e3b925",
+          "size": 429,
+          "required": true
+        },
+        {
+          "path": "resourcepacks/NinjaScroll_UI/assets/customnpcs/textures/gui/standardbg.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/customnpcs/textures/gui/standardbg.png",
+          "sha256": "5b442d92bfcba220c96086c5ff0994d863f0b634f0bd861e4f5121143b9104c6",
+          "size": 1930,
+          "required": true
+        },
+        {
+          "path": "resourcepacks/NinjaScroll_UI/assets/customnpcs/textures/gui/trader.png",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/customnpcs/textures/gui/trader.png",
+          "sha256": "15d6a063a2c40855abb04ac3010d92f00a89f0eca889b74a79cd7f42952aa0a7",
+          "size": 2366,
+          "required": true
+        },
+        {
           "path": "resourcepacks/NinjaScroll_UI/assets/dynamicdojutsu/textures/gui/empty_dojutsu_slot.png",
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/assets/dynamicdojutsu/textures/gui/empty_dojutsu_slot.png",
           "sha256": "7dadac2cccc5d27cf5bd850aad88454afbc216b9bc9ffe4f3242fd74ea389b06",
@@ -4545,6 +4580,13 @@
           "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/ninja_scroll_inventory.bbmodel",
           "sha256": "1e0846f0db63fd47363a72ed2017700dfe72324a063f6249aa53b41fde2af3ef",
           "size": 16555,
+          "required": true
+        },
+        {
+          "path": "resourcepacks/NinjaScroll_UI/pack.mcmeta",
+          "url": "https://raw.githubusercontent.com/Lyonn23/NRModpack-Client/main/resourcepacks/NinjaScroll_UI/pack.mcmeta",
+          "sha256": "a9ef4550f90f059f7be1917e7fee739841522c6b7dcaed95273baa05cdee459d",
+          "size": 122,
           "required": true
         },
         {
