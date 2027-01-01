@@ -11,7 +11,7 @@ bobView:true
 anaglyph3d:false
 maxFps:160
 fboEnable:true
-difficulty:2
+difficulty:0
 fancyGraphics:false
 ao:1
 renderClouds:fast
@@ -96,11 +96,11 @@ key_Scene reset:0
 key_Quest Log:11
 key_key.naruto_jutsu_addon.sword_skill_previous:208
 key_key.talentbound.profile:50
-key_key.mcreator.specialjutsu1:19
-key_key.mcreator.specialjutsu2:20
-key_key.mcreator.specialjutsu3:34
+key_key.mcreator.specialjutsu1:0
+key_key.mcreator.specialjutsu2:0
+key_key.mcreator.specialjutsu3:0
 key_key.mcreator.powerincrease:-96
-key_key.mcreator.specialjutsu4:35
+key_key.mcreator.specialjutsu4:0
 key_key.mcreator.specialjutsu5:0
 key_key.jei.toggleOverlay:24:CONTROL
 key_key.jei.focusSearch:33:CONTROL
@@ -140,10 +140,10 @@ key_Rage Mode:0:SHIFT
 key_Biju Trade:48:SHIFT
 key_Challenge mode:37
 key_key.carry.desc:0
-key_key.dynamicdojutsu.ability1:19
-key_key.dynamicdojutsu.ability2:33
-key_key.dynamicdojutsu.ability3:34
-key_key.dynamicdojutsu.ability4:35
+key_key.dynamicdojutsu.ability1:0
+key_key.dynamicdojutsu.ability2:0
+key_key.dynamicdojutsu.ability3:0
+key_key.dynamicdojutsu.ability4:0
 key_key.dynamicdojutsu.sharingan_toggle:211
 key_key.dynamicdojutsu.sharingan_form_up:200
 key_key.dynamicdojutsu.sharingan_form_down:208
@@ -159,13 +159,13 @@ key_key.dynamicdojutsu.cosmetics:210
 key_key.dynamicdojutsu.moveset:199
 key_key.dynamicdojutsu.school_hub:41
 key_key.dynamicdojutsu.share_sharingan:0
-key_key.edenaddon.kamui_grab:35:SHIFT
-key_key.edenaddon.kamui_retrieve:-96:SHIFT
-key_key.edenaddon.kamui_projectile:28
-key_key.edenaddon.edo_coat:37
-key_key.edenaddon.edo_break:21
-key_key.edenaddon.edo_command:76
-key_key.edenaddon.edo_vault:48
+key_key.edenaddon.kamui_grab:0:SHIFT
+key_key.edenaddon.kamui_retrieve:0:SHIFT
+key_key.edenaddon.kamui_projectile:0
+key_key.edenaddon.edo_coat:0
+key_key.edenaddon.edo_break:0
+key_key.edenaddon.edo_command:0
+key_key.edenaddon.edo_vault:0
 key_FpsReducer.key.guiOpen:0
 key_FpsReducer.key.forceIdle:0
 key_key.infinity.desc:0
@@ -173,10 +173,12 @@ key_key.infinitycopy.desc:0
 key_key.infinitysave.desc:0
 key_key.mcreator.chakra_charge_button:0
 key_key.narutoqoladdon.recharge:45
-key_key.mcreator.special_jutsu_4:0
+key_Menú de Habilidades:207
+key_Alternar Modo Combate:44
 key_key.mcreator.special_jutsu_3:0
-key_key.mcreator.special_jutsu_1:0
 key_key.mcreator.special_jutsu_2:0
+key_key.mcreator.special_jutsu_4:0
+key_key.mcreator.special_jutsu_1:0
 key_key.mcreator.special_jutsu_5:0
 key_keybind.universaltweaks.clear_toasts:11:CONTROL
 key_key.vitalityhud.open_settings:0
@@ -190,7 +192,7 @@ key_key.voice_chat_settings:0
 key_key.voice_chat_group:39
 key_key.voice_chat_toggle_recording:0
 key_key.voice_chat_adjust_volumes:0
-key_key.edenaddon.shiki_pull:72
+key_key.edenaddon.shiki_pull:0
 key_key.entityculling.toggle:-1
 soundCategory_master:0.20198676
 soundCategory_music:0.35915494
